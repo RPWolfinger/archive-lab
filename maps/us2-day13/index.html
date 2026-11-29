@@ -98,6 +98,13 @@ body{margin:0;color:var(--ink);font-family:"Comic Neue","Comic Sans MS",system-u
   .sheet{width:1000px;max-width:none;margin:0;box-shadow:none;zoom:.72;padding-top:14px;padding-bottom:10px}.grid{gap:16px 20px}.title{margin-bottom:12px}
   *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
 }
+
+.poster{width:1000px;max-width:100%;margin:0 auto 18px;background:#fff;border-radius:8px;box-shadow:0 8px 30px #0002;overflow:hidden}
+.poster img{display:block;width:100%;height:auto}
+.textver{width:1000px;max-width:100%;margin:0 auto 24px;font-family:Nunito,sans-serif}
+.textver>summary{cursor:pointer;font-weight:800;color:var(--navy);padding:10px 14px;background:#fff;border:2px solid var(--navy);border-radius:30px;display:inline-block}
+.textver[open]>summary{margin-bottom:12px}
+@media print{.poster{width:100%;box-shadow:none;border-radius:0;margin:0}.textver{display:none!important}}
 </style>
 </head>
 <body>
@@ -106,9 +113,12 @@ body{margin:0;color:var(--ink);font-family:"Comic Neue","Comic Sans MS",system-u
   
   <a href="#deeper">🔍 Go deeper</a>
   <a href="../">🗺 All maps</a>
+  <a href="map.pdf" target="_blank" rel="noopener">⬇ Download PDF</a>
   <button type="button" class="main" onclick="print()">🖨 Print this map</button>
 </div>
 
+<div class="poster"><img src="map.jpg" alt="Mind map: Comparing Colonial Regions. A text version is below the map." width="1275" height="1650"></div>
+<details class="textver" id="textver"><summary>📝 Read the text version</summary>
 <div class="sheet">
   <div class="maptag">Unit 2 · Day 13</div>
   <div class="title"><h1>Comparing Colonial Regions</h1><span class="sub">New England · Middle · Chesapeake · Lower South · c. 1750</span></div>
@@ -132,6 +142,7 @@ body{margin:0;color:var(--ink);font-family:"Comic Neue","Comic Sans MS",system-u
   <div class="foot">WolfOS Mind Maps · U.S. History · Unit 2 · Mr. Wolfinger · Sources: Taylor (2001); Greene (1988); McCusker &amp; Menard (1985).</div>
 </div>
 
+</details>
 <div class="deep" id="deeper">
   <h2>🔍 Go deeper</h2>
   
@@ -174,6 +185,7 @@ body{margin:0;color:var(--ink);font-family:"Comic Neue","Comic Sans MS",system-u
     });
   }
   const redraw = () => { drawCloud(); drawArrows(); };
+  document.getElementById('textver').addEventListener('toggle', () => setTimeout(redraw, 50));
   if (location.hash === '#print') addEventListener('load', () => setTimeout(() => { redraw(); print(); }, 900));
   addEventListener('resize', redraw); addEventListener('load', redraw); addEventListener('beforeprint', redraw); addEventListener('afterprint', redraw);
   if (document.fonts) document.fonts.ready.then(redraw); redraw();
