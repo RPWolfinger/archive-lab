@@ -174,6 +174,7 @@ body{margin:0;color:var(--ink);font-family:"Comic Neue","Comic Sans MS",system-u
     });
   }
   const redraw = () => { drawCloud(); drawArrows(); };
+  if (location.hash === '#print') addEventListener('load', () => setTimeout(() => { redraw(); print(); }, 900));
   addEventListener('resize', redraw); addEventListener('load', redraw); addEventListener('beforeprint', redraw); addEventListener('afterprint', redraw);
   if (document.fonts) document.fonts.ready.then(redraw); redraw();
   const Q = [["Cuneiform was first used mainly to\u2026", ["write poetry", "keep records of goods and labor", "carve tomb art", "ask ancestors questions"], 1, "It began as accounting."], ["A cylinder seal was used to\u2026", ["roll a signature onto wet clay", "cut stone", "measure floods", "play music"], 0, "It marked ownership and signed documents."], ["Which idea from Sumer do we still use?", ["Base-60 time (60 minutes)", "Paper money", "The alphabet", "Coins"], 0, "Our 60-minute hour comes from Sumerian math."]], qz = document.getElementById('quiz');

@@ -174,6 +174,7 @@ body{margin:0;color:var(--ink);font-family:"Comic Neue","Comic Sans MS",system-u
     });
   }
   const redraw = () => { drawCloud(); drawArrows(); };
+  if (location.hash === '#print') addEventListener('load', () => setTimeout(() => { redraw(); print(); }, 900));
   addEventListener('resize', redraw); addEventListener('load', redraw); addEventListener('beforeprint', redraw); addEventListener('afterprint', redraw);
   if (document.fonts) document.fonts.ready.then(redraw); redraw();
   const Q = [["Which conclusion is best supported by evidence?", ["He was murdered", "Illness such as malaria and a leg injury likely contributed", "A curse killed him", "He died old"], 1, "Supported by the 2005 CT scan and 2010 DNA study."], ["Why did the murder theory weaken?", ["The mummy was lost", "A CT scan suggested the skull fragments came from embalming", "Carter confessed", "A letter was found"], 1, "Better technology changed the picture."], ["Why is Tut so famous today?", ["He conquered the most land", "His tomb was found nearly intact", "He built the pyramids", "He wrote laws"], 1, "Most royal tombs had been robbed."]], qz = document.getElementById('quiz');

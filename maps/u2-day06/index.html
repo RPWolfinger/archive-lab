@@ -174,6 +174,7 @@ body{margin:0;color:var(--ink);font-family:"Comic Neue","Comic Sans MS",system-u
     });
   }
   const redraw = () => { drawCloud(); drawArrows(); };
+  if (location.hash === '#print') addEventListener('load', () => setTimeout(() => { redraw(); print(); }, 900));
   addEventListener('resize', redraw); addEventListener('load', redraw); addEventListener('beforeprint', redraw); addEventListener('afterprint', redraw);
   if (document.fonts) document.fonts.ready.then(redraw); redraw();
   const Q = [["Upper Egypt is located\u2026", ["in the north, at the delta", "in the south, upriver", "on the Red Sea", "in Mesopotamia"], 1, "The Nile flows north, so 'upper' means south."], ["Who is credited with uniting Upper and Lower Egypt?", ["Hammurabi", "Narmer", "Sargon", "Tutankhamun"], 1, "About 3100 BCE."], ["Why did deserts help Egypt?", ["They had rich soil", "They protected Egypt from invaders", "They brought rain", "They had gold rivers"], 1, "Deserts on both sides made invasion hard."]], qz = document.getElementById('quiz');

@@ -174,6 +174,7 @@ body{margin:0;color:var(--ink);font-family:"Comic Neue","Comic Sans MS",system-u
     });
   }
   const redraw = () => { drawCloud(); drawArrows(); };
+  if (location.hash === '#print') addEventListener('load', () => setTimeout(() => { redraw(); print(); }, 900));
   addEventListener('resize', redraw); addEventListener('load', redraw); addEventListener('beforeprint', redraw); addEventListener('afterprint', redraw);
   if (document.fonts) document.fonts.ready.then(redraw); redraw();
   const Q = [["Shang oracle bones mostly record\u2026", ["trade receipts", "laws", "questions the king asked his ancestors", "poems"], 2, "Topics include harvests, weather, war and illness."], ["How were answers read?", ["From cracks made by heating the bone", "From the stars", "From a priest's dream", "From tea leaves"], 0, "Diviners heated the bone until it cracked."], ["Fu Hao was\u2026", ["a Zhou emperor", "a Shang queen and military general", "a diviner from Egypt", "a river god"], 1, "Wife of King Wu Ding, she led armies."]], qz = document.getElementById('quiz');

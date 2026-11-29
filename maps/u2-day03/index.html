@@ -174,6 +174,7 @@ body{margin:0;color:var(--ink);font-family:"Comic Neue","Comic Sans MS",system-u
     });
   }
   const redraw = () => { drawCloud(); drawArrows(); };
+  if (location.hash === '#print') addEventListener('load', () => setTimeout(() => { redraw(); print(); }, 900));
   addEventListener('resize', redraw); addEventListener('load', redraw); addEventListener('beforeprint', redraw); addEventListener('afterprint', redraw);
   if (document.fonts) document.fonts.ready.then(redraw); redraw();
   const Q = [["What was a ziggurat?", ["A royal tomb", "A stepped temple platform", "A city wall", "A clay tablet"], 1, "It rose at the center of the city."], ["Before Sargon, Sumer was\u2026", ["one kingdom", "rival independent city-states", "part of Egypt", "empty desert"], 1, "Each city had its own ruler and god."], ["Temples in Sumer also served as\u2026", ["schools only", "warehouses and employers", "prisons", "harbors"], 1, "Tablets show temples stored grain and paid workers."]], qz = document.getElementById('quiz');

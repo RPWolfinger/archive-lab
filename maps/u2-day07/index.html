@@ -174,6 +174,7 @@ body{margin:0;color:var(--ink);font-family:"Comic Neue","Comic Sans MS",system-u
     });
   }
   const redraw = () => { drawCloud(); drawArrows(); };
+  if (location.hash === '#print') addEventListener('load', () => setTimeout(() => { redraw(); print(); }, 900));
   addEventListener('resize', redraw); addEventListener('load', redraw); addEventListener('beforeprint', redraw); addEventListener('afterprint', redraw);
   if (document.fonts) document.fonts.ready.then(redraw); redraw();
   const Q = [["Ma'at means\u2026", ["wealth", "order and balance", "war", "writing"], 1, "Keeping ma'at was the pharaoh's main job."], ["The Deir el-Medina records are useful because they\u2026", ["show only the pharaoh's view", "show everyday workers' lives, including a strike", "prove the pyramids took one year", "are in cuneiform"], 1, "They give voice to the workers."], ["A pharaoh differed from a Sumerian king because he was\u2026", ["elected", "seen as a god himself", "a priest only", "foreign"], 1, "Sumerian kings served the gods; pharaohs were treated as gods."]], qz = document.getElementById('quiz');
