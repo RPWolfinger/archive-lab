@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unit 2 · Day 7: Egypt: Pharaohs, Belief, and Government · WolfOS Mind Maps</title>
+<style>
+@font-face{font-family:Fredoka;font-weight:600;src:url(../fonts/fredoka-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Fredoka;font-weight:700;src:url(../fonts/fredoka-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Comic Neue";font-weight:400;src:url(../fonts/comic-neue-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Comic Neue";font-weight:700;src:url(../fonts/comic-neue-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:Nunito;font-weight:400;src:url(../fonts/nunito-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Nunito;font-weight:800;src:url(../fonts/nunito-latin-800-normal.woff2) format("woff2")}
+:root{--navy:#1d2a66;--ink:#23264a;--hl:#ffe066}
+*{box-sizing:border-box}
+html{background:#efeae0}
+body{margin:0;color:var(--ink);font-family:"Comic Neue","Comic Sans MS",system-ui,sans-serif;font-size:17px;line-height:1.25}
+.bar{display:flex;gap:10px;align-items:center;justify-content:center;flex-wrap:wrap;padding:12px;font-family:Nunito,sans-serif;font-weight:800;font-size:14px}
+.bar a,.bar button{font:inherit;color:var(--navy);background:#fff;border:2px solid var(--navy);border-radius:30px;padding:7px 16px;cursor:pointer;text-decoration:none;box-shadow:2px 3px 0 var(--navy)}
+.bar button.main{background:var(--hl)}
+/* ---------- poster ---------- */
+.sheet{position:relative;width:1000px;max-width:100%;margin:0 auto 30px;background:#fffdf7;border-radius:8px;padding:20px 24px 18px;box-shadow:0 8px 30px #0002}
+.maptag{position:absolute;left:22px;top:22px;font-family:Fredoka;font-weight:600;font-size:20px;color:var(--navy);background:#dbe9ff;border:2.5px solid #6d9ee8;border-radius:12px;padding:2px 12px}
+.title{text-align:center;margin:0 0 16px;padding:0 120px}
+.title h1{display:inline;margin:0;font-family:Fredoka;font-weight:700;font-size:54px;line-height:1.08;color:var(--navy);text-transform:uppercase;letter-spacing:.5px;
+  background:linear-gradient(transparent 58%,var(--hl) 58%,var(--hl) 92%,transparent 92%);-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 10px}
+.title .sub{display:block;margin-top:8px;font-weight:700;font-size:18px;color:#5a5f80}
+.grid{position:relative;display:grid;grid-template-columns:1fr .62fr .62fr 1fr;grid-template-rows:auto auto auto auto;gap:22px 22px}
+#arrows{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:3;overflow:visible}
+.box{position:relative;z-index:1;background:var(--bg);border:3px solid var(--bd);border-radius:24px;padding:12px 16px 12px}
+.box h2{display:flex;align-items:center;gap:10px;margin:0 0 8px;font-family:Fredoka;font-weight:600;font-size:29px;line-height:1.05;color:var(--navy)}
+.box h2 .ic{font-size:38px;line-height:1;filter:drop-shadow(1px 2px 0 #0001)}
+.box h2 .u{background:var(--hi);border-radius:16px;padding:2px 12px 3px}
+.box ul{margin:0;padding:0 0 0 22px}
+.box li{margin:3px 0}
+.box li::marker{color:var(--navy);font-size:20px}
+.box b{font-weight:700;color:#11163a}
+.kt{margin-top:9px;font-size:15.5px}
+.kt span{font-weight:700;background:var(--hi);border-radius:10px;padding:1px 8px;color:var(--navy)}
+.green{--bg:#f0faef;--bd:#7cc57f;--hi:#cdeec9}.blue{--bg:#eef5ff;--bd:#6aa3ea;--hi:#cfe2ff}.purple{--bg:#f5f0ff;--bd:#a58ce0;--hi:#e2d6ff}
+.orange{--bg:#fff3ea;--bd:#f0a46c;--hi:#ffdcc2}.yellow{--bg:#fffae6;--bd:#f2c94c;--hi:#ffeaa0}.sky{--bg:#eef6ff;--bd:#5b9be6;--hi:#cfe2ff}
+.causes{grid-column:1/3;grid-row:1}.events{grid-column:3/5;grid-row:1}
+.people{grid-column:1;grid-row:2}.ideas{grid-column:4;grid-row:2}
+.effects{grid-column:1/3;grid-row:3}.matters{grid-column:3/5;grid-row:3}
+/* centre cloud */
+.hub{grid-column:2/4;grid-row:2;position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px 40px 66px;margin:-30px -6px}
+.hub svg.cloud{position:absolute;inset:0;width:100%;height:100%;z-index:-1;overflow:visible}
+.hub h3{margin:0;font-family:Fredoka;font-weight:700;font-size:44px;line-height:1;color:var(--navy)}
+.swoosh{display:block;width:200px;height:14px;margin:4px auto 10px}
+.hub .pic{position:relative;margin:2px 0 10px}
+.hub img{display:block;width:140px;height:150px;object-fit:cover;background:#fff;border:6px solid #fff;border-bottom-width:14px;border-radius:4px;box-shadow:2px 4px 10px #0003;transform:rotate(-3deg)}
+.hub svg.sketch{display:block;width:214px;height:205px;margin:-10px 0 0;overflow:visible}
+.ktl{width:88%}
+.ktl .ban{display:inline-block;font-family:Fredoka;font-weight:600;font-size:17px;letter-spacing:1px;color:var(--navy);background:#dbe9ff;border:2.5px solid #6d9ee8;padding:1px 18px;border-radius:6px}
+.ktl .row{position:relative;display:flex;justify-content:space-between;margin-top:12px}
+.ktl .row:before{content:"";position:absolute;left:5%;right:5%;top:7px;border-top:3px solid var(--navy)}
+.ktl .d{position:relative;flex:1;font-size:14.5px;line-height:1.1;padding:21px 4px 0}
+.ktl .d:before{content:"";position:absolute;top:0;left:50%;margin-left:-8px;width:16px;height:16px;border-radius:50%;background:var(--navy)}
+.ktl .d b{display:block;font-size:16px}
+/* common mistakes */
+.mist{grid-column:1/5;grid-row:4;display:flex;align-items:center;gap:16px;background:#fff1ef;border:3px solid #e8776b;border-radius:24px;padding:12px 18px;position:relative;z-index:1}
+.mist .h{display:flex;align-items:center;gap:10px;font-family:Fredoka;font-weight:600;font-size:30px;line-height:1;color:#b3261e;flex:none;padding-right:16px;border-right:2.5px solid #e8776b99}
+.mist .h .ic{font-size:42px}
+.mist ul{flex:1;margin:0;padding-left:20px;font-size:16px}.mist li{margin:3px 0}.mist li::marker{color:#c0392b}
+.mist .art{font-size:50px;flex:none}
+.foot{margin-top:12px;font-family:Nunito,sans-serif;font-size:11.5px;color:#7a7a8a;text-align:center}
+/* ---------- go deeper ---------- */
+.deep{width:1000px;max-width:100%;margin:0 auto 40px;display:grid;grid-template-columns:1.15fr 1fr;gap:20px;font-family:Nunito,sans-serif;font-size:16px;line-height:1.45}
+.deep h2{grid-column:1/3;margin:6px 0 0;font-family:Fredoka;font-weight:700;font-size:32px;text-align:center;color:var(--navy)}
+.card{background:#fff;border:3px solid var(--navy);border-radius:22px;padding:14px 18px;box-shadow:4px 4px 0 var(--navy)}
+.card h3{margin:0 0 8px;font-family:Fredoka;font-weight:600;font-size:24px;color:var(--navy)}
+.card .sub{font-size:14px;color:#555;margin-bottom:4px}
+.lw{border:2px solid #23264a22;border-radius:14px;padding:8px 12px;margin:8px 0;background:#fffbea}
+.lw q{display:block;font-family:"Comic Neue",sans-serif;font-weight:700;font-size:17px;line-height:1.35;margin:2px 0}
+.lw small{color:#555}
+.ask{margin-top:10px;padding:10px 12px;border-radius:14px;background:var(--navy);color:#fff}
+.think ol{margin:0;padding-left:22px}.think li{margin:6px 0}
+.quiz .qq{margin:10px 0}.quiz .qq p{margin:0 0 6px;font-weight:800}
+.quiz button{display:block;width:100%;text-align:left;margin:5px 0;padding:8px 14px;border:2px solid #23264a44;border-radius:30px;background:#fff;font:inherit;cursor:pointer}
+.quiz button:hover{border-color:var(--navy)}
+.quiz button.ok{background:#e3f6e4;border-color:#2f9e44}.quiz button.no{background:#ffe6ee;border-color:#d6336c}
+.quiz .fb{font-size:14px;color:#555;min-height:1.2em}
+.src{font-size:13.5px;color:#555}.src li{margin:3px 0}
+.wide{grid-column:1/-1}
+/* ---------- phones ---------- */
+@media screen and (max-width:900px){
+  .sheet{padding:16px 12px;border-radius:0}.maptag{position:static;display:inline-block;margin-bottom:8px}
+  .title{padding:0}.title h1{font-size:34px}
+  .grid{grid-template-columns:1fr;gap:16px}#arrows{display:none}
+  .grid>*{grid-column:1!important;grid-row:auto!important}.hub{order:-1;margin:0;padding:50px 40px 60px}
+  .mist{flex-direction:column;align-items:flex-start}.mist .h{border:none}.mist .art{display:none}
+  .deep{grid-template-columns:1fr;padding:0 12px}.deep h2{grid-column:1}
+}
+/* ---------- print: one portrait page ---------- */
+@page{size:letter portrait;margin:.25in}
+@media print{
+  html,body{background:#fff}.bar,.deep{display:none!important}
+  .sheet{width:1000px;max-width:none;margin:0;box-shadow:none;zoom:.72;padding-top:14px;padding-bottom:10px}.grid{gap:16px 20px}.title{margin-bottom:12px}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<div class="bar">
+  <a href="../../ramesses-ii/">🏛 See it in 3D</a>
+  
+  <a href="#deeper">🔍 Go deeper</a>
+  <a href="../">🗺 All maps</a>
+  <button type="button" class="main" onclick="print()">🖨 Print this map</button>
+</div>
+
+<div class="sheet">
+  <div class="maptag">Unit 2 · Day 7</div>
+  <div class="title"><h1>Egypt: Pharaohs, Belief, and Government</h1><span class="sub">How did Egyptian rulers use religion to hold power?</span></div>
+  <div class="grid" id="grid">
+    <svg id="arrows" aria-hidden="true"></svg>
+    <section class="box green causes" data-a="1"><h2><span class="ic">🙏</span><span class="u">Causes</span></h2><ul><li>Egyptians believed the gods kept the world in <b>ma&#x27;at</b>: order and balance.</li><li>The <b>pharaoh</b> was seen as a living god, <b>Horus on earth</b>.</li><li>A ruler tied to the gods was very hard to <b>challenge</b>.</li></ul><div class="kt"><span>Key terms:</span> ma&#x27;at, divine kingship, Horus</div></section>
+    <section class="box blue events" data-a="1"><h2><span class="ic">🗓️</span><span class="u">Key events</span></h2><ul><li><b>c. 3100 BCE:</b> Narmer unites Egypt; the <b>double crown</b> stands for both lands.</li><li><b>c. 2560 BCE:</b> pyramids built by organized, fed workforces.</li><li><b>c. 1550–1070 BCE:</b> New Kingdom pharaohs are buried in the <b>Valley of the Kings</b>.</li><li><b>c. 1157 BCE:</b> workers at <b>Deir el-Medina</b> strike when rations are late.</li></ul><div class="kt"><span>Key terms:</span> dynasty, Old Kingdom, New Kingdom</div></section>
+    <section class="box purple people" data-a="1"><h2><span class="ic">👑</span><span class="u">Key people</span></h2><ul><li><b>Pharaoh</b>: ruler, high priest and keeper of ma&#x27;at.</li><li><b>Priests and officials (viziers)</b>: ran temples and collected taxes.</li><li><b>Royal tomb workers</b>: skilled craftsmen who kept detailed records.</li></ul><div class="kt"><span>Key terms:</span> pharaoh, vizier, priest</div></section>
+    <div class="hub" id="hub">
+      <svg class="cloud" id="cloud" aria-hidden="true"></svg>
+      <h3>Pharaohs and<br>Belief</h3>
+      <svg class="swoosh" viewBox="0 0 200 14" aria-hidden="true"><path d="M4 9 C50 2 120 2 196 7" fill="none" stroke="#ffd43b" stroke-width="7" stroke-linecap="round"/></svg>
+      <svg class="sketch" viewBox="0 0 240 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sketch of a winged sun disk above a pharaoh&#x27;s crook and flail"><defs><filter id="rough" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="2.6"/></filter></defs><ellipse cx="120" cy="217" rx="78" ry="8" fill="#2a2d4f" opacity=".12"/><g filter="url(#rough)" stroke-linejoin="round" stroke-linecap="round"><path d="M138 52 Q180 30 220 40 Q204 50 212 56 Q190 58 196 66 Q170 68 138 62 Z" fill="#2f5fb3" stroke="#2a2d4f" stroke-width="2.4"/><path d="M150 48.0 L146 64" stroke="#f3c450" stroke-width="2"/><path d="M164 46.5 L160 63" stroke="#f3c450" stroke-width="2"/><path d="M178 45.0 L174 62" stroke="#f3c450" stroke-width="2"/><path d="M192 43.5 L188 61" stroke="#f3c450" stroke-width="2"/><path d="M206 42.0 L202 60" stroke="#f3c450" stroke-width="2"/><path d="M102 52 Q60 30 20 40 Q36 50 28 56 Q50 58 44 66 Q70 68 102 62 Z" fill="#2f5fb3" stroke="#2a2d4f" stroke-width="2.4"/><path d="M90 48.0 L94 64" stroke="#f3c450" stroke-width="2"/><path d="M76 46.5 L80 63" stroke="#f3c450" stroke-width="2"/><path d="M62 45.0 L66 62" stroke="#f3c450" stroke-width="2"/><path d="M48 43.5 L52 61" stroke="#f3c450" stroke-width="2"/><path d="M34 42.0 L38 60" stroke="#f3c450" stroke-width="2"/><circle cx="120" cy="56" r="17" fill="#e8772e" stroke="#2a2d4f" stroke-width="2.6"/><path d="M110 210 L146 106 Q154 86 140 82 Q128 82 130 96" fill="none" stroke="#2a2d4f" stroke-width="9"/><path d="M110 210 L146 106 Q154 86 140 82 Q128 82 130 96" fill="none" stroke="#2f5fb3" stroke-width="5"/><path d="M110 210 l6 -17" stroke="#f3c450" stroke-width="5"/><path d="M122 176 l6 -17" stroke="#f3c450" stroke-width="5"/><path d="M134 142 l6 -17" stroke="#f3c450" stroke-width="5"/><path d="M134 210 L98 110" stroke="#2a2d4f" stroke-width="8"/><path d="M134 210 L98 110" stroke="#f3c450" stroke-width="4"/><path d="M98 110 Q84 130 80 148" fill="none" stroke="#2a2d4f" stroke-width="5"/><path d="M98 110 Q84 130 80 148" fill="none" stroke="#c0392b" stroke-width="2.6"/><path d="M98 110 Q90 130 88 148" fill="none" stroke="#2a2d4f" stroke-width="5"/><path d="M98 110 Q90 130 88 148" fill="none" stroke="#c0392b" stroke-width="2.6"/><path d="M98 110 Q96 130 96 148" fill="none" stroke="#2a2d4f" stroke-width="5"/><path d="M98 110 Q96 130 96 148" fill="none" stroke="#c0392b" stroke-width="2.6"/><path d="M70 206 L170 206 L162 190 L78 190 Z" fill="#f3c450" stroke="#2a2d4f" stroke-width="2.6"/><path d="M30 114 Q31.5 118.5 36 120 Q31.5 121.5 30 126 Q28.5 121.5 24 120 Q28.5 118.5 30 114Z" fill="#ffc940" stroke="#2a2d4f" stroke-width="1.4"/><path d="M210 125 Q211.5 128.5 215 130 Q211.5 131.5 210 135 Q208.5 131.5 205 130 Q208.5 128.5 210 125Z" fill="#ffc940" stroke="#2a2d4f" stroke-width="1.4"/></g></svg>
+      <div class="ktl"><span class="ban">KEY TIMELINE</span><div class="row"><div class="d"><b>c. 3100 BCE</b>Egypt united</div><div class="d"><b>c. 2560 BCE</b>Great Pyramid</div><div class="d"><b>c. 1157 BCE</b>workers&#x27; strike</div></div></div>
+    </div>
+    <section class="box orange ideas" data-a="1"><h2><span class="ic">🏺</span><span class="u">Power: Key ideas</span></h2><ul><li>Art showed the pharaoh <b>larger</b> than everyone, standing with the gods.</li><li>The <b>crook and flail</b> showed the king as shepherd and protector.</li><li>Belief in the <b>afterlife</b> led to mummies, tombs and grave goods.</li></ul><div class="kt"><span>Key terms:</span> afterlife, mummification, symbol</div></section>
+    <section class="box yellow effects" data-a="1"><h2><span class="ic">🌍</span><span class="u">Effects</span></h2><ul><li>Egypt stayed <b>unified</b> for long periods under god-kings.</li><li>Huge temples and tombs needed <b>taxes and labor</b>.</li><li>Workers&#x27; records show people could <b>organize and protest</b>.</li></ul><div class="kt"><span>Key terms:</span> labor, taxation, strike</div></section>
+    <section class="box sky matters" data-a="1"><h2><span class="ic">🔍</span><span class="u">Why it matters</span></h2><ul><li>Rulers have long used <b>religion</b> to justify power.</li><li>Official art is a kind of <b>propaganda</b>: it shows how rulers wanted to be seen.</li><li>Workers&#x27; records give us the <b>voices left out</b> of royal art.</li></ul><div class="kt"><span>Key terms:</span> propaganda, perspective</div></section>
+    <div class="mist"><div class="h"><span class="ic">⚠️</span>Common<br>mistakes</div><ul><li>Thinking <b>enslaved people built the pyramids</b> (evidence points to organized, paid and fed workers).</li><li>Thinking <b>all pharaohs had pyramids</b> (later pharaohs used hidden tombs in the Valley of the Kings).</li><li>Thinking Egyptian art shows people <b>as they looked</b> (size and pose showed importance).</li></ul><div class="art">☀️</div></div>
+  </div>
+  <div class="foot">WolfOS Mind Maps · World Studies · Unit 2 · Mr. Wolfinger · Sources: Kemp (2006); McDowell (1999); Lehner (1997); Shaw (2000).</div>
+</div>
+
+<div class="deep" id="deeper">
+  <h2>🔍 Go deeper</h2>
+  
+  <div style="display:grid;gap:20px;align-content:start">
+    <div class="card think"><h3>🧠 Think like a historian</h3><ol><li><b>Sourcing:</b> Who paid for tomb art, and who was it made for?</li><li><b>Close reading:</b> What do the workers&#x27; absence notes (like &quot;brewing beer&quot;) tell us?</li><li><b>Corroborate:</b> How do tomb art and workers&#x27; records tell different stories?</li><li><b>Compare:</b> How was a pharaoh different from a Sumerian king?</li></ol></div>
+    <div class="card quiz"><h3>✅ Quick check</h3><div id="quiz"></div></div>
+  </div>
+  <div class="card src wide"><h3 style="font-size:20px">Sources</h3><ul><li>Barry J. Kemp, <i>Ancient Egypt: Anatomy of a Civilization</i>, 2nd ed. (Routledge, 2006).</li><li>A. G. McDowell, <i>Village Life in Ancient Egypt: Laundry Lists and Love Songs</i> (Oxford University Press, 1999).</li><li>Mark Lehner, <i>The Complete Pyramids</i> (Thames &amp; Hudson, 1997).</li><li>Ian Shaw, ed., <i>The Oxford History of Ancient Egypt</i> (Oxford University Press, 2000).</li></ul></div>
+  
+</div>
+
+<script>
+(() => {
+  const NS = 'http://www.w3.org/2000/svg', grid = document.getElementById('grid'), arrows = document.getElementById('arrows'), hub = document.getElementById('hub'), cloud = document.getElementById('cloud');
+  const el = (n, a) => { const e = document.createElementNS(NS, n); for (const k in a) e.setAttribute(k, a[k]); return e; };
+  function drawCloud() {
+    const w = hub.offsetWidth, h = hub.offsetHeight; cloud.setAttribute('viewBox', `0 0 ${w} ${h}`); cloud.innerHTML = '';
+    const cx = w / 2, cy = h / 2, rx = w / 2 - 16, ry = h / 2 - 16, N = 20; let d = '';
+    for (let i = 0; i <= N; i++) { const t = -Math.PI / 2 + i * 2 * Math.PI / N, x = cx + rx * Math.cos(t), y = cy + ry * Math.sin(t);
+      if (!i) d = `M${x} ${y}`; else { const t0 = t - 2 * Math.PI / N, r = Math.hypot(x - cx - rx * Math.cos(t0), y - cy - ry * Math.sin(t0)) * (0.55 + 0.05 * Math.sin(i * 1.7)); d += ` A${r} ${r} 0 0 1 ${x} ${y}`; } }
+    cloud.append(el('path', { d, fill: '#fff8d8', stroke: '#f4c95d', 'stroke-width': 4, 'stroke-linejoin': 'round', style: 'filter:drop-shadow(0 0 10px #ffe9a8)' }));
+  }
+  function drawArrows() {
+    if (getComputedStyle(arrows).display === 'none') return;
+    const G = grid.getBoundingClientRect(), H = hub.getBoundingClientRect(); arrows.setAttribute('viewBox', `0 0 ${G.width} ${G.height}`); arrows.innerHTML = '';
+    const defs = el('defs', {}); arrows.append(defs);
+    const hc = { x: (H.left + H.right) / 2 - G.left, y: (H.top + H.bottom) / 2 - G.top }, hrx = H.width / 2 - 22, hry = H.height / 2 - 22;
+    grid.querySelectorAll('[data-a]').forEach((b, i) => {
+      const col = getComputedStyle(b).getPropertyValue('--bd').trim(), r = b.getBoundingClientRect();
+      const m = el('marker', { id: 'ah' + i, viewBox: '0 0 10 10', refX: 7, refY: 5, markerWidth: 5, markerHeight: 5, orient: 'auto' });
+      m.append(el('path', { d: 'M0 0L10 5L0 10z', fill: col })); defs.append(m);
+      const L = r.left - G.left, R = r.right - G.left, T = r.top - G.top, B = r.bottom - G.top; let sx, sy;
+      if (R < H.left - G.left + 30) { sx = R + 4; sy = Math.min(B - 40, Math.max(T + 40, hc.y)); }          // left column box
+      else if (L > H.right - G.left - 30) { sx = L - 4; sy = Math.min(B - 40, Math.max(T + 40, hc.y)); }     // right column box
+      else if (B < H.top - G.top + 40) { sx = (L + R) / 2 < hc.x ? R - 60 : L + 60; sy = B + 4; }           // top row
+      else { sx = (L + R) / 2 < hc.x ? R - 60 : L + 60; sy = T - 4; }                                       // bottom row
+      const a = Math.atan2(sy - hc.y, sx - hc.x), ex = hc.x + hrx * Math.cos(a), ey = hc.y + hry * Math.sin(a);
+      const mx = (sx + ex) / 2 - (ey - sy) * 0.25, my = (sy + ey) / 2 + (ex - sx) * 0.25;
+      arrows.append(el('path', { d: `M${sx} ${sy} Q${mx} ${my} ${ex} ${ey}`, fill: 'none', stroke: col, 'stroke-width': 3.5, 'stroke-linecap': 'round', 'marker-end': `url(#ah${i})` }));
+    });
+  }
+  const redraw = () => { drawCloud(); drawArrows(); };
+  addEventListener('resize', redraw); addEventListener('load', redraw); addEventListener('beforeprint', redraw); addEventListener('afterprint', redraw);
+  if (document.fonts) document.fonts.ready.then(redraw); redraw();
+  const Q = [["Ma'at means\u2026", ["wealth", "order and balance", "war", "writing"], 1, "Keeping ma'at was the pharaoh's main job."], ["The Deir el-Medina records are useful because they\u2026", ["show only the pharaoh's view", "show everyday workers' lives, including a strike", "prove the pyramids took one year", "are in cuneiform"], 1, "They give voice to the workers."], ["A pharaoh differed from a Sumerian king because he was\u2026", ["elected", "seen as a god himself", "a priest only", "foreign"], 1, "Sumerian kings served the gods; pharaohs were treated as gods."]], qz = document.getElementById('quiz');
+  Q.forEach(([q, opts, ok, why]) => { const d = document.createElement('div'); d.className = 'qq'; const p = document.createElement('p'); p.textContent = q; d.append(p);
+    const fb = document.createElement('div'); fb.className = 'fb';
+    opts.forEach((o, i) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = o;
+      b.onclick = () => { d.querySelectorAll('button').forEach(x => x.classList.remove('ok', 'no')); b.classList.add(i === ok ? 'ok' : 'no'); fb.textContent = (i === ok ? 'Yes! ' : 'Not quite. ') + why; }; d.append(b); });
+    d.append(fb); qz.append(d); });
+})();
+</script>
+</body>
+</html>

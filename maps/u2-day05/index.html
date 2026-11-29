@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unit 2 · Day 5: Empires, Sargon, and Hammurabi · WolfOS Mind Maps</title>
+<style>
+@font-face{font-family:Fredoka;font-weight:600;src:url(../fonts/fredoka-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Fredoka;font-weight:700;src:url(../fonts/fredoka-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Comic Neue";font-weight:400;src:url(../fonts/comic-neue-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Comic Neue";font-weight:700;src:url(../fonts/comic-neue-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:Nunito;font-weight:400;src:url(../fonts/nunito-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Nunito;font-weight:800;src:url(../fonts/nunito-latin-800-normal.woff2) format("woff2")}
+:root{--navy:#1d2a66;--ink:#23264a;--hl:#ffe066}
+*{box-sizing:border-box}
+html{background:#efeae0}
+body{margin:0;color:var(--ink);font-family:"Comic Neue","Comic Sans MS",system-ui,sans-serif;font-size:17px;line-height:1.25}
+.bar{display:flex;gap:10px;align-items:center;justify-content:center;flex-wrap:wrap;padding:12px;font-family:Nunito,sans-serif;font-weight:800;font-size:14px}
+.bar a,.bar button{font:inherit;color:var(--navy);background:#fff;border:2px solid var(--navy);border-radius:30px;padding:7px 16px;cursor:pointer;text-decoration:none;box-shadow:2px 3px 0 var(--navy)}
+.bar button.main{background:var(--hl)}
+/* ---------- poster ---------- */
+.sheet{position:relative;width:1000px;max-width:100%;margin:0 auto 30px;background:#fffdf7;border-radius:8px;padding:20px 24px 18px;box-shadow:0 8px 30px #0002}
+.maptag{position:absolute;left:22px;top:22px;font-family:Fredoka;font-weight:600;font-size:20px;color:var(--navy);background:#dbe9ff;border:2.5px solid #6d9ee8;border-radius:12px;padding:2px 12px}
+.title{text-align:center;margin:0 0 16px;padding:0 120px}
+.title h1{display:inline;margin:0;font-family:Fredoka;font-weight:700;font-size:54px;line-height:1.08;color:var(--navy);text-transform:uppercase;letter-spacing:.5px;
+  background:linear-gradient(transparent 58%,var(--hl) 58%,var(--hl) 92%,transparent 92%);-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 10px}
+.title .sub{display:block;margin-top:8px;font-weight:700;font-size:18px;color:#5a5f80}
+.grid{position:relative;display:grid;grid-template-columns:1fr .62fr .62fr 1fr;grid-template-rows:auto auto auto auto;gap:22px 22px}
+#arrows{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:3;overflow:visible}
+.box{position:relative;z-index:1;background:var(--bg);border:3px solid var(--bd);border-radius:24px;padding:12px 16px 12px}
+.box h2{display:flex;align-items:center;gap:10px;margin:0 0 8px;font-family:Fredoka;font-weight:600;font-size:29px;line-height:1.05;color:var(--navy)}
+.box h2 .ic{font-size:38px;line-height:1;filter:drop-shadow(1px 2px 0 #0001)}
+.box h2 .u{background:var(--hi);border-radius:16px;padding:2px 12px 3px}
+.box ul{margin:0;padding:0 0 0 22px}
+.box li{margin:3px 0}
+.box li::marker{color:var(--navy);font-size:20px}
+.box b{font-weight:700;color:#11163a}
+.kt{margin-top:9px;font-size:15.5px}
+.kt span{font-weight:700;background:var(--hi);border-radius:10px;padding:1px 8px;color:var(--navy)}
+.green{--bg:#f0faef;--bd:#7cc57f;--hi:#cdeec9}.blue{--bg:#eef5ff;--bd:#6aa3ea;--hi:#cfe2ff}.purple{--bg:#f5f0ff;--bd:#a58ce0;--hi:#e2d6ff}
+.orange{--bg:#fff3ea;--bd:#f0a46c;--hi:#ffdcc2}.yellow{--bg:#fffae6;--bd:#f2c94c;--hi:#ffeaa0}.sky{--bg:#eef6ff;--bd:#5b9be6;--hi:#cfe2ff}
+.causes{grid-column:1/3;grid-row:1}.events{grid-column:3/5;grid-row:1}
+.people{grid-column:1;grid-row:2}.ideas{grid-column:4;grid-row:2}
+.effects{grid-column:1/3;grid-row:3}.matters{grid-column:3/5;grid-row:3}
+/* centre cloud */
+.hub{grid-column:2/4;grid-row:2;position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px 40px 66px;margin:-30px -6px}
+.hub svg.cloud{position:absolute;inset:0;width:100%;height:100%;z-index:-1;overflow:visible}
+.hub h3{margin:0;font-family:Fredoka;font-weight:700;font-size:44px;line-height:1;color:var(--navy)}
+.swoosh{display:block;width:200px;height:14px;margin:4px auto 10px}
+.hub .pic{position:relative;margin:2px 0 10px}
+.hub img{display:block;width:140px;height:150px;object-fit:cover;background:#fff;border:6px solid #fff;border-bottom-width:14px;border-radius:4px;box-shadow:2px 4px 10px #0003;transform:rotate(-3deg)}
+.hub svg.sketch{display:block;width:214px;height:205px;margin:-10px 0 0;overflow:visible}
+.ktl{width:88%}
+.ktl .ban{display:inline-block;font-family:Fredoka;font-weight:600;font-size:17px;letter-spacing:1px;color:var(--navy);background:#dbe9ff;border:2.5px solid #6d9ee8;padding:1px 18px;border-radius:6px}
+.ktl .row{position:relative;display:flex;justify-content:space-between;margin-top:12px}
+.ktl .row:before{content:"";position:absolute;left:5%;right:5%;top:7px;border-top:3px solid var(--navy)}
+.ktl .d{position:relative;flex:1;font-size:14.5px;line-height:1.1;padding:21px 4px 0}
+.ktl .d:before{content:"";position:absolute;top:0;left:50%;margin-left:-8px;width:16px;height:16px;border-radius:50%;background:var(--navy)}
+.ktl .d b{display:block;font-size:16px}
+/* common mistakes */
+.mist{grid-column:1/5;grid-row:4;display:flex;align-items:center;gap:16px;background:#fff1ef;border:3px solid #e8776b;border-radius:24px;padding:12px 18px;position:relative;z-index:1}
+.mist .h{display:flex;align-items:center;gap:10px;font-family:Fredoka;font-weight:600;font-size:30px;line-height:1;color:#b3261e;flex:none;padding-right:16px;border-right:2.5px solid #e8776b99}
+.mist .h .ic{font-size:42px}
+.mist ul{flex:1;margin:0;padding-left:20px;font-size:16px}.mist li{margin:3px 0}.mist li::marker{color:#c0392b}
+.mist .art{font-size:50px;flex:none}
+.foot{margin-top:12px;font-family:Nunito,sans-serif;font-size:11.5px;color:#7a7a8a;text-align:center}
+/* ---------- go deeper ---------- */
+.deep{width:1000px;max-width:100%;margin:0 auto 40px;display:grid;grid-template-columns:1.15fr 1fr;gap:20px;font-family:Nunito,sans-serif;font-size:16px;line-height:1.45}
+.deep h2{grid-column:1/3;margin:6px 0 0;font-family:Fredoka;font-weight:700;font-size:32px;text-align:center;color:var(--navy)}
+.card{background:#fff;border:3px solid var(--navy);border-radius:22px;padding:14px 18px;box-shadow:4px 4px 0 var(--navy)}
+.card h3{margin:0 0 8px;font-family:Fredoka;font-weight:600;font-size:24px;color:var(--navy)}
+.card .sub{font-size:14px;color:#555;margin-bottom:4px}
+.lw{border:2px solid #23264a22;border-radius:14px;padding:8px 12px;margin:8px 0;background:#fffbea}
+.lw q{display:block;font-family:"Comic Neue",sans-serif;font-weight:700;font-size:17px;line-height:1.35;margin:2px 0}
+.lw small{color:#555}
+.ask{margin-top:10px;padding:10px 12px;border-radius:14px;background:var(--navy);color:#fff}
+.think ol{margin:0;padding-left:22px}.think li{margin:6px 0}
+.quiz .qq{margin:10px 0}.quiz .qq p{margin:0 0 6px;font-weight:800}
+.quiz button{display:block;width:100%;text-align:left;margin:5px 0;padding:8px 14px;border:2px solid #23264a44;border-radius:30px;background:#fff;font:inherit;cursor:pointer}
+.quiz button:hover{border-color:var(--navy)}
+.quiz button.ok{background:#e3f6e4;border-color:#2f9e44}.quiz button.no{background:#ffe6ee;border-color:#d6336c}
+.quiz .fb{font-size:14px;color:#555;min-height:1.2em}
+.src{font-size:13.5px;color:#555}.src li{margin:3px 0}
+.wide{grid-column:1/-1}
+/* ---------- phones ---------- */
+@media screen and (max-width:900px){
+  .sheet{padding:16px 12px;border-radius:0}.maptag{position:static;display:inline-block;margin-bottom:8px}
+  .title{padding:0}.title h1{font-size:34px}
+  .grid{grid-template-columns:1fr;gap:16px}#arrows{display:none}
+  .grid>*{grid-column:1!important;grid-row:auto!important}.hub{order:-1;margin:0;padding:50px 40px 60px}
+  .mist{flex-direction:column;align-items:flex-start}.mist .h{border:none}.mist .art{display:none}
+  .deep{grid-template-columns:1fr;padding:0 12px}.deep h2{grid-column:1}
+}
+/* ---------- print: one portrait page ---------- */
+@page{size:letter portrait;margin:.25in}
+@media print{
+  html,body{background:#fff}.bar,.deep{display:none!important}
+  .sheet{width:1000px;max-width:none;margin:0;box-shadow:none;zoom:.72;padding-top:14px;padding-bottom:10px}.grid{gap:16px 20px}.title{margin-bottom:12px}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<div class="bar">
+  <a href="../../hammurabi/">🏛 See it in 3D</a>
+  <a href="https://youtu.be/VkX-kRR1v24" target="_blank" rel="noopener">▶ Watch the video</a>
+  <a href="#deeper">🔍 Go deeper</a>
+  <a href="../">🗺 All maps</a>
+  <button type="button" class="main" onclick="print()">🖨 Print this map</button>
+</div>
+
+<div class="sheet">
+  <div class="maptag">Unit 2 · Day 5</div>
+  <div class="title"><h1>Empires, Sargon, and Hammurabi</h1><span class="sub">Akkad c. 2334 BCE · Babylon c. 1754 BCE · is a written law a fair law?</span></div>
+  <div class="grid" id="grid">
+    <svg id="arrows" aria-hidden="true"></svg>
+    <section class="box green causes" data-a="1"><h2><span class="ic">⚔️</span><span class="u">Causes</span></h2><ul><li>Rival Sumerian city-states fought over <b>water and land</b>.</li><li><b>Sargon of Akkad</b> conquered them and united them into the <b>first empire</b>.</li><li>Later, <b>Hammurabi</b> united Mesopotamia and needed shared rules for a big kingdom.</li></ul><div class="kt"><span>Key terms:</span> empire, conquest, Akkad, Babylon</div></section>
+    <section class="box blue events" data-a="1"><h2><span class="ic">🗓️</span><span class="u">Key events</span></h2><ul><li><b>c. 2334 BCE:</b> Sargon founds the Akkadian Empire.</li><li><b>c. 1792 BCE:</b> Hammurabi becomes king of Babylon.</li><li><b>c. 1754 BCE:</b> about 282 laws are carved on a public stone <b>stele</b>.</li><li><b>1901:</b> French archaeologists find the stele at Susa, in Iran.</li></ul><div class="kt"><span>Key terms:</span> stele, cuneiform, Susa</div></section>
+    <section class="box purple people" data-a="1"><h2><span class="ic">👑</span><span class="u">Key people</span></h2><ul><li><b>Sargon of Akkad</b>: built the first empire with a standing army and loyal governors.</li><li><b>Hammurabi</b>: king of Babylon who had the laws carved.</li><li><b>Shamash</b>: god of justice, shown handing Hammurabi his power.</li></ul><div class="kt"><span>Key terms:</span> monarchy, governor, god of justice</div></section>
+    <div class="hub" id="hub">
+      <svg class="cloud" id="cloud" aria-hidden="true"></svg>
+      <h3>Sargon and<br>Hammurabi</h3>
+      <svg class="swoosh" viewBox="0 0 200 14" aria-hidden="true"><path d="M4 9 C50 2 120 2 196 7" fill="none" stroke="#ffd43b" stroke-width="7" stroke-linecap="round"/></svg>
+      <svg class="sketch" viewBox="0 0 240 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Top of the stele: King Hammurabi standing before the god Shamash"><defs><filter id="rough" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="2.6"/></filter></defs><ellipse cx="120" cy="217" rx="78" ry="8" fill="#2a2d4f" opacity=".12"/><g filter="url(#rough)" stroke-linejoin="round" stroke-linecap="round"><path d="M62 212 L62 72 C62 30 90 12 120 12 C150 12 178 30 178 72 L178 212 Z" fill="#5a6079" stroke="#2a2d4f" stroke-width="3.2"/><path d="M68 208 L68 74 C68 40 88 22 108 18 C88 30 78 48 78 76 L78 208 Z" fill="#7b83a1" opacity=".55"/><path d="M74 98 L74 72 C74 40 96 24 120 24 C144 24 166 40 166 72 L166 98 Z" fill="#7a829f" stroke="#2a2d4f" stroke-width="2.2"/><circle cx="96" cy="45" r="7" fill="#8f97b3" stroke="#2a2d4f" stroke-width="2"/><path d="M89 41 Q96 34 103 41" fill="#5a6079" stroke="#2a2d4f" stroke-width="1.8"/><path d="M88 53 L104 53 L109 95 L83 95 Z" fill="#8f97b3" stroke="#2a2d4f" stroke-width="2"/><path d="M101 58 L110 47" stroke="#2a2d4f" stroke-width="2.6"/><path d="M90 64 L102 64 M89 75 L104 75 M87 86 L106 86" stroke="#2a2d4f" stroke-width="1.2" opacity=".6"/><path d="M131 38 L134 30 L138 37 L142 29 L146 37 L149 30 L151 38 Z" fill="#8f97b3" stroke="#2a2d4f" stroke-width="1.8"/><circle cx="141" cy="46" r="8" fill="#8f97b3" stroke="#2a2d4f" stroke-width="2"/><path d="M136 52 Q141 62 146 52" fill="#8f97b3" stroke="#2a2d4f" stroke-width="1.6"/><path d="M150 56 L160 50 M151 60 L162 58 M130 56 L124 49" stroke="#ffd54a" stroke-width="2.4"/><path d="M129 57 L153 57 L157 95 L125 95 Z" fill="#8f97b3" stroke="#2a2d4f" stroke-width="2"/><path d="M127 68 L155 68 M126 79 L156 79 M125 88 L157 88" stroke="#2a2d4f" stroke-width="1.4"/><path d="M155 70 L165 70 L165 95 L156 95" fill="#6a7290" stroke="#2a2d4f" stroke-width="1.8"/><path d="M128 62 L116 60" stroke="#2a2d4f" stroke-width="2"/><circle cx="113" cy="60" r="3.6" fill="none" stroke="#2a2d4f" stroke-width="1.8"/><path d="M113 63 L113 70" stroke="#2a2d4f" stroke-width="1.8"/><path d="M72 110 l5 0 M72 107.8 l0 4.4" stroke="#dfe3f2" stroke-width="1.5"/><path d="M92 110 l5 0 M92 107.8 l0 4.4" stroke="#dfe3f2" stroke-width="1.5"/><path d="M110 110 l5 0 M110 107.8 l0 4.4" stroke="#dfe3f2" stroke-width="1.5"/><path d="M121 110 l5 0 M121 107.8 l0 4.4" stroke="#dfe3f2" stroke-width="1.5"/><path d="M132 110 l5 0 M132 107.8 l0 4.4" stroke="#dfe3f2" stroke-width="1.5"/><path d="M153 107 l0 6 M151 107 l4 0" stroke="#dfe3f2" stroke-width="1.5"/><path d="M160 107 l0 6 M158 107 l4 0" stroke="#dfe3f2" stroke-width="1.5"/><path d="M165 110 l5 0 M165 107.8 l0 4.4" stroke="#dfe3f2" stroke-width="1.5"/><path d="M74 116 l0 6 M72 116 l4 0" stroke="#dfe3f2" stroke-width="1.5"/><path d="M85 116 l0 6 M83 116 l4 0" stroke="#dfe3f2" stroke-width="1.5"/><path d="M94 119 l5 0 M94 116.8 l0 4.4" stroke="#dfe3f2" stroke-width="1.5"/><path d="M109 119 l5 0 M109 116.8 l0 4.4" stroke="#dfe3f2" stroke-width="1.5"/><path d="M140 116 l0 6 M138 116 l4 0" stroke="#dfe3f2" stroke-width="1.5"/><path d="M147 119 l5 0 M147 116.8 l0 4.4" stroke="#dfe3f2" stroke-width="1.5"/><path d="M72 128 l5 0 M72 125.8 l0 4.4" stroke="#dfe3f2" stroke-width="1.5"/><path d="M79 128 l5 0 M79 125.8 l0 4.4" stroke="#dfe3f2" stroke-width="1.5"/><path d="M88 128 l5 0 M88 125.8 l0 4.4" stroke="#dfe3f2" stroke-width="1.5"/><path d="M101 125 l0 6 M99 125 l4 0" stroke="#dfe3f2" stroke-width="1.5"/><path d="M119 125 l0 6 M117 125 l4 0" stroke="#dfe3f2" stroke-width="1.5"/><path d="M126 125 l0 6 M124 125 l4 0" stroke="#dfe3f2" stroke-width="1.5"/><path d="M131 128 l5 0 M131 125.8 l0 4.4" stroke="#dfe3f2" stroke-width="1.5"/><path d="M142 125 l0 6 M140 125 l4 0" stroke="#dfe3f2" stroke-width="1.5"/><path d="M149 128 l5 0 M149 125.8 l0 4.4" stroke="#dfe3f2" stroke-width="1.5"/><path d="M72 137 l5 0 M72 134.8 l0 4.4" stroke="#dfe3f2" stroke-width="1.5"/><path d="M90 134 l0 6 M88 134 l4 0" stroke="#dfe3f2" stroke-width="1.5"/><path d="M101 134 l0 6 M99 134 l4 0" stroke="#dfe3f2" stroke-width="1.5"/><path d="M110 137 l5 0 M110 134.8 l0 4.4" stroke="#dfe3f2" stroke-width="1.5"/><path d="M119 134 l0 6 M117 134 l4 0" stroke="#dfe3f2" stroke-width="1.5"/><path d="M128 134 l0 6 M126 134 l4 0" stroke="#dfe3f2" stroke-width="1.5"/><path d="M154 137 l5 0 M154 134.8 l0 4.4" stroke="#dfe3f2" stroke-width="1.5"/><path d="M74 143 l0 6 M72 143 l4 0" stroke="#dfe3f2" stroke-width="1.5"/><path d="M82 143 l0 6 M80 143 l4 0" stroke="#dfe3f2" stroke-width="1.5"/><path d="M93 143 l0 6 M91 143 l4 0" stroke="#dfe3f2" stroke-width="1.5"/><path d="M100 146 l5 0 M100 143.8 l0 4.4" stroke="#dfe3f2" stroke-width="1.5"/><path d="M123 146 l5 0 M123 143.8 l0 4.4" stroke="#dfe3f2" stroke-width="1.5"/><path d="M132 146 l5 0 M132 143.8 l0 4.4" stroke="#dfe3f2" stroke-width="1.5"/><path d="M150 146 l5 0 M150 143.8 l0 4.4" stroke="#dfe3f2" stroke-width="1.5"/><path d="M165 146 l5 0 M165 143.8 l0 4.4" stroke="#dfe3f2" stroke-width="1.5"/><path d="M72 155 l5 0 M72 152.8 l0 4.4" stroke="#dfe3f2" stroke-width="1.5"/><path d="M83 155 l5 0 M83 152.8 l0 4.4" stroke="#dfe3f2" stroke-width="1.5"/><path d="M102 152 l0 6 M100 152 l4 0" stroke="#dfe3f2" stroke-width="1.5"/><path d="M110 152 l0 6 M108 152 l4 0" stroke="#dfe3f2" stroke-width="1.5"/><path d="M129 152 l0 6 M127 152 l4 0" stroke="#dfe3f2" stroke-width="1.5"/><path d="M134 155 l5 0 M134 152.8 l0 4.4" stroke="#dfe3f2" stroke-width="1.5"/><path d="M72 164 l5 0 M72 161.8 l0 4.4" stroke="#dfe3f2" stroke-width="1.5"/><path d="M83 161 l0 6 M81 161 l4 0" stroke="#dfe3f2" stroke-width="1.5"/><path d="M90 164 l5 0 M90 161.8 l0 4.4" stroke="#dfe3f2" stroke-width="1.5"/><path d="M101 164 l5 0 M101 161.8 l0 4.4" stroke="#dfe3f2" stroke-width="1.5"/><path d="M114 161 l0 6 M112 161 l4 0" stroke="#dfe3f2" stroke-width="1.5"/><path d="M120 164 l5 0 M120 161.8 l0 4.4" stroke="#dfe3f2" stroke-width="1.5"/><path d="M131 161 l0 6 M129 161 l4 0" stroke="#dfe3f2" stroke-width="1.5"/><path d="M145 164 l5 0 M145 161.8 l0 4.4" stroke="#dfe3f2" stroke-width="1.5"/><path d="M72 173 l5 0 M72 170.8 l0 4.4" stroke="#dfe3f2" stroke-width="1.5"/><path d="M79 173 l5 0 M79 170.8 l0 4.4" stroke="#dfe3f2" stroke-width="1.5"/><path d="M86 173 l5 0 M86 170.8 l0 4.4" stroke="#dfe3f2" stroke-width="1.5"/><path d="M93 173 l5 0 M93 170.8 l0 4.4" stroke="#dfe3f2" stroke-width="1.5"/><path d="M111 173 l5 0 M111 170.8 l0 4.4" stroke="#dfe3f2" stroke-width="1.5"/><path d="M120 170 l0 6 M118 170 l4 0" stroke="#dfe3f2" stroke-width="1.5"/><path d="M133 173 l5 0 M133 170.8 l0 4.4" stroke="#dfe3f2" stroke-width="1.5"/><path d="M144 173 l5 0 M144 170.8 l0 4.4" stroke="#dfe3f2" stroke-width="1.5"/><path d="M153 173 l5 0 M153 170.8 l0 4.4" stroke="#dfe3f2" stroke-width="1.5"/><path d="M162 170 l0 6 M160 170 l4 0" stroke="#dfe3f2" stroke-width="1.5"/><path d="M80 182 l5 0 M80 179.8 l0 4.4" stroke="#dfe3f2" stroke-width="1.5"/><path d="M98 182 l5 0 M98 179.8 l0 4.4" stroke="#dfe3f2" stroke-width="1.5"/><path d="M106 182 l5 0 M106 179.8 l0 4.4" stroke="#dfe3f2" stroke-width="1.5"/><path d="M117 182 l5 0 M117 179.8 l0 4.4" stroke="#dfe3f2" stroke-width="1.5"/><path d="M136 182 l5 0 M136 179.8 l0 4.4" stroke="#dfe3f2" stroke-width="1.5"/><path d="M155 182 l5 0 M155 179.8 l0 4.4" stroke="#dfe3f2" stroke-width="1.5"/><path d="M72 191 l5 0 M72 188.8 l0 4.4" stroke="#dfe3f2" stroke-width="1.5"/><path d="M85 188 l0 6 M83 188 l4 0" stroke="#dfe3f2" stroke-width="1.5"/><path d="M94 188 l0 6 M92 188 l4 0" stroke="#dfe3f2" stroke-width="1.5"/><path d="M103 191 l5 0 M103 188.8 l0 4.4" stroke="#dfe3f2" stroke-width="1.5"/><path d="M112 191 l5 0 M112 188.8 l0 4.4" stroke="#dfe3f2" stroke-width="1.5"/><path d="M123 191 l5 0 M123 188.8 l0 4.4" stroke="#dfe3f2" stroke-width="1.5"/><path d="M150 188 l0 6 M148 188 l4 0" stroke="#dfe3f2" stroke-width="1.5"/><path d="M161 188 l0 6 M159 188 l4 0" stroke="#dfe3f2" stroke-width="1.5"/><path d="M79 200 l5 0 M79 197.8 l0 4.4" stroke="#dfe3f2" stroke-width="1.5"/><path d="M90 200 l5 0 M90 197.8 l0 4.4" stroke="#dfe3f2" stroke-width="1.5"/><path d="M97 200 l5 0 M97 197.8 l0 4.4" stroke="#dfe3f2" stroke-width="1.5"/><path d="M106 197 l0 6 M104 197 l4 0" stroke="#dfe3f2" stroke-width="1.5"/><path d="M133 197 l0 6 M131 197 l4 0" stroke="#dfe3f2" stroke-width="1.5"/><path d="M148 197 l0 6 M146 197 l4 0" stroke="#dfe3f2" stroke-width="1.5"/><path d="M155 197 l0 6 M153 197 l4 0" stroke="#dfe3f2" stroke-width="1.5"/><path d="M40 39 Q41.5 44.5 47 46 Q41.5 47.5 40 53 Q38.5 47.5 33 46 Q38.5 44.5 40 39Z" fill="#ffc940" stroke="#2a2d4f" stroke-width="1.4"/><path d="M205 64 Q206.5 68.5 211 70 Q206.5 71.5 205 76 Q203.5 71.5 199 70 Q203.5 68.5 205 64Z" fill="#ffc940" stroke="#2a2d4f" stroke-width="1.4"/><path d="M196 22 Q197.5 24.5 200 26 Q197.5 27.5 196 30 Q194.5 27.5 192 26 Q194.5 24.5 196 22Z" fill="#ffc940" stroke="#2a2d4f" stroke-width="1.4"/></g></svg>
+      <div class="ktl"><span class="ban">KEY TIMELINE</span><div class="row"><div class="d"><b>c. 2334 BCE</b>Sargon&#x27;s empire</div><div class="d"><b>c. 1754 BCE</b>Hammurabi&#x27;s laws</div><div class="d"><b>1901 CE</b>stele found</div></div></div>
+    </div>
+    <section class="box orange ideas" data-a="1"><h2><span class="ic">⚖️</span><span class="u">The Code: Key ideas</span></h2><ul><li>Written as cases: &quot;<b>If</b> a man does this, <b>then</b> this happens.&quot;</li><li>&quot;Eye for an eye&quot; only between equals. Hurting a poorer person or a slave meant <b>paying silver</b>.</li><li>Professionals answered for their work: a builder whose house killed the owner was put to death.</li></ul><div class="kt"><span>Key terms:</span> code, social class, <i>lex talionis</i></div></section>
+    <section class="box yellow effects" data-a="1"><h2><span class="ic">🏛️</span><span class="u">Effects</span></h2><ul><li>Empires spread <b>one language</b> (Akkadian) and shared rule.</li><li>Scribes copied Hammurabi&#x27;s laws for <b>over 1,000 years</b>.</li><li>Similar laws appear across the Near East, including the Hebrew Bible.</li></ul><div class="kt"><span>Key terms:</span> legacy, Near East</div></section>
+    <section class="box sky matters" data-a="1"><h2><span class="ic">🔍</span><span class="u">Why it matters</span></h2><ul><li>Shows the idea that laws should be <b>written down</b> and known by all.</li><li>Reveals that justice was <b>not equal</b>: it depended on your class.</li><li>Historians still debate whether judges used it, or if it was royal <b>propaganda</b>.</li></ul><div class="kt"><span>Key terms:</span> rule of law, equality, propaganda</div></section>
+    <div class="mist"><div class="h"><span class="ic">⚠️</span>Common<br>mistakes</div><ul><li>Thinking Hammurabi wrote the <b>first</b> laws (Ur-Nammu&#x27;s laws are about 350 years older).</li><li>Thinking &quot;eye for an eye&quot; applied to <b>everyone</b> (it applied between equals; others paid fines).</li><li>Thinking <b>Sargon and Hammurabi</b> ruled the same empire (Sargon ruled Akkad about 400 years earlier).</li></ul><div class="art">⚖️</div></div>
+  </div>
+  <div class="foot">WolfOS Mind Maps · World Studies · Unit 2 · Mr. Wolfinger · Sources: Van De Mieroop (2005, 2016); Roth (1997); King (1910).</div>
+</div>
+
+<div class="deep" id="deeper">
+  <h2>🔍 Go deeper</h2>
+  <div class="card"><h3>📖 Read the source yourself</h3><div class="sub">From the Code, translated by L. W. King (1910). Same injury, three different victims.</div><div class="lw"><b>Law 196</b><q>If a man put out the eye of another man, his eye shall be put out.</q><small>Victim: a free man of full status.</small></div><div class="lw"><b>Law 198</b><q>If he put out the eye of a freed man, or break the bone of a freed man, he shall pay one gold mina.</q><small>Victim: a commoner. (Modern translators read &quot;one mina of silver.&quot;)</small></div><div class="lw"><b>Law 199</b><q>If he put out the eye of a man&#x27;s slave, or break the bone of a man&#x27;s slave, he shall pay one-half of its value.</q><small>Victim: an enslaved person. The money goes to the <b>owner</b>.</small></div><div class="lw"><b>Law 229</b><q>If a builder build a house for some one, and does not construct it properly, and the house which he built fall in and kill its owner, then that builder shall be put to death.</q></div><div class="ask">Who does the law protect? In Law 199, who gets paid, and why does that matter?</div></div>
+  <div style="display:grid;gap:20px;align-content:start">
+    <div class="card think"><h3>🧠 Think like a historian</h3><ol><li><b>Sourcing:</b> Who made this stele, and who was it meant to impress?</li><li><b>Close reading:</b> Compare Laws 196, 198 and 199. What do they show?</li><li><b>Contextualize:</b> Why would a conqueror want one set of written laws?</li><li><b>Argue:</b> Just, unjust, or it depends? Pick one law and defend your corner.</li></ol></div>
+    <div class="card quiz"><h3>✅ Quick check</h3><div id="quiz"></div></div>
+  </div>
+  <div class="card src wide"><h3 style="font-size:20px">Sources</h3><ul><li>Marc Van De Mieroop, <i>King Hammurabi of Babylon: A Biography</i> (Blackwell, 2005).</li><li>Martha T. Roth, <i>Law Collections from Mesopotamia and Asia Minor</i>, 2nd ed. (Scholars Press, 1997).</li><li>L. W. King, trans., <i>The Code of Hammurabi</i> (1910), Yale Law School, The Avalon Project.</li><li>Marc Van De Mieroop, <i>A History of the Ancient Near East, ca. 3000–323 BC</i>, 3rd ed. (Wiley-Blackwell, 2016).</li></ul></div>
+  
+</div>
+
+<script>
+(() => {
+  const NS = 'http://www.w3.org/2000/svg', grid = document.getElementById('grid'), arrows = document.getElementById('arrows'), hub = document.getElementById('hub'), cloud = document.getElementById('cloud');
+  const el = (n, a) => { const e = document.createElementNS(NS, n); for (const k in a) e.setAttribute(k, a[k]); return e; };
+  function drawCloud() {
+    const w = hub.offsetWidth, h = hub.offsetHeight; cloud.setAttribute('viewBox', `0 0 ${w} ${h}`); cloud.innerHTML = '';
+    const cx = w / 2, cy = h / 2, rx = w / 2 - 16, ry = h / 2 - 16, N = 20; let d = '';
+    for (let i = 0; i <= N; i++) { const t = -Math.PI / 2 + i * 2 * Math.PI / N, x = cx + rx * Math.cos(t), y = cy + ry * Math.sin(t);
+      if (!i) d = `M${x} ${y}`; else { const t0 = t - 2 * Math.PI / N, r = Math.hypot(x - cx - rx * Math.cos(t0), y - cy - ry * Math.sin(t0)) * (0.55 + 0.05 * Math.sin(i * 1.7)); d += ` A${r} ${r} 0 0 1 ${x} ${y}`; } }
+    cloud.append(el('path', { d, fill: '#fff8d8', stroke: '#f4c95d', 'stroke-width': 4, 'stroke-linejoin': 'round', style: 'filter:drop-shadow(0 0 10px #ffe9a8)' }));
+  }
+  function drawArrows() {
+    if (getComputedStyle(arrows).display === 'none') return;
+    const G = grid.getBoundingClientRect(), H = hub.getBoundingClientRect(); arrows.setAttribute('viewBox', `0 0 ${G.width} ${G.height}`); arrows.innerHTML = '';
+    const defs = el('defs', {}); arrows.append(defs);
+    const hc = { x: (H.left + H.right) / 2 - G.left, y: (H.top + H.bottom) / 2 - G.top }, hrx = H.width / 2 - 22, hry = H.height / 2 - 22;
+    grid.querySelectorAll('[data-a]').forEach((b, i) => {
+      const col = getComputedStyle(b).getPropertyValue('--bd').trim(), r = b.getBoundingClientRect();
+      const m = el('marker', { id: 'ah' + i, viewBox: '0 0 10 10', refX: 7, refY: 5, markerWidth: 5, markerHeight: 5, orient: 'auto' });
+      m.append(el('path', { d: 'M0 0L10 5L0 10z', fill: col })); defs.append(m);
+      const L = r.left - G.left, R = r.right - G.left, T = r.top - G.top, B = r.bottom - G.top; let sx, sy;
+      if (R < H.left - G.left + 30) { sx = R + 4; sy = Math.min(B - 40, Math.max(T + 40, hc.y)); }          // left column box
+      else if (L > H.right - G.left - 30) { sx = L - 4; sy = Math.min(B - 40, Math.max(T + 40, hc.y)); }     // right column box
+      else if (B < H.top - G.top + 40) { sx = (L + R) / 2 < hc.x ? R - 60 : L + 60; sy = B + 4; }           // top row
+      else { sx = (L + R) / 2 < hc.x ? R - 60 : L + 60; sy = T - 4; }                                       // bottom row
+      const a = Math.atan2(sy - hc.y, sx - hc.x), ex = hc.x + hrx * Math.cos(a), ey = hc.y + hry * Math.sin(a);
+      const mx = (sx + ex) / 2 - (ey - sy) * 0.25, my = (sy + ey) / 2 + (ex - sx) * 0.25;
+      arrows.append(el('path', { d: `M${sx} ${sy} Q${mx} ${my} ${ex} ${ey}`, fill: 'none', stroke: col, 'stroke-width': 3.5, 'stroke-linecap': 'round', 'marker-end': `url(#ah${i})` }));
+    });
+  }
+  const redraw = () => { drawCloud(); drawArrows(); };
+  addEventListener('resize', redraw); addEventListener('load', redraw); addEventListener('beforeprint', redraw); addEventListener('afterprint', redraw);
+  if (document.fonts) document.fonts.ready.then(redraw); redraw();
+  const Q = [["Sargon of Akkad is known for\u2026", ["the first law code", "uniting the Sumerian city-states into the first empire", "building pyramids", "reading the Indus script"], 1, "About 2334 BCE."], ["A free man puts out the eye of an enslaved person. What happens?", ["He loses his own eye.", "He pays half the slave's price to the slave's owner.", "Nothing happens.", "He becomes enslaved himself."], 1, "Law 199: a payment, and it goes to the owner, not to the person who was hurt."], ["Is a written law automatically fair?", ["Yes, always", "No: it is public, but it can still treat people unequally", "Only if a god wrote it", "Only in Egypt"], 1, "Laws 196\u2013199 punished the same injury differently by class."]], qz = document.getElementById('quiz');
+  Q.forEach(([q, opts, ok, why]) => { const d = document.createElement('div'); d.className = 'qq'; const p = document.createElement('p'); p.textContent = q; d.append(p);
+    const fb = document.createElement('div'); fb.className = 'fb';
+    opts.forEach((o, i) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = o;
+      b.onclick = () => { d.querySelectorAll('button').forEach(x => x.classList.remove('ok', 'no')); b.classList.add(i === ok ? 'ok' : 'no'); fb.textContent = (i === ok ? 'Yes! ' : 'Not quite. ') + why; }; d.append(b); });
+    d.append(fb); qz.append(d); });
+})();
+</script>
+</body>
+</html>

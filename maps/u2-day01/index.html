@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unit 2 · Day 1: What Makes a Civilization? · WolfOS Mind Maps</title>
+<style>
+@font-face{font-family:Fredoka;font-weight:600;src:url(../fonts/fredoka-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Fredoka;font-weight:700;src:url(../fonts/fredoka-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Comic Neue";font-weight:400;src:url(../fonts/comic-neue-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Comic Neue";font-weight:700;src:url(../fonts/comic-neue-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:Nunito;font-weight:400;src:url(../fonts/nunito-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Nunito;font-weight:800;src:url(../fonts/nunito-latin-800-normal.woff2) format("woff2")}
+:root{--navy:#1d2a66;--ink:#23264a;--hl:#ffe066}
+*{box-sizing:border-box}
+html{background:#efeae0}
+body{margin:0;color:var(--ink);font-family:"Comic Neue","Comic Sans MS",system-ui,sans-serif;font-size:17px;line-height:1.25}
+.bar{display:flex;gap:10px;align-items:center;justify-content:center;flex-wrap:wrap;padding:12px;font-family:Nunito,sans-serif;font-weight:800;font-size:14px}
+.bar a,.bar button{font:inherit;color:var(--navy);background:#fff;border:2px solid var(--navy);border-radius:30px;padding:7px 16px;cursor:pointer;text-decoration:none;box-shadow:2px 3px 0 var(--navy)}
+.bar button.main{background:var(--hl)}
+/* ---------- poster ---------- */
+.sheet{position:relative;width:1000px;max-width:100%;margin:0 auto 30px;background:#fffdf7;border-radius:8px;padding:20px 24px 18px;box-shadow:0 8px 30px #0002}
+.maptag{position:absolute;left:22px;top:22px;font-family:Fredoka;font-weight:600;font-size:20px;color:var(--navy);background:#dbe9ff;border:2.5px solid #6d9ee8;border-radius:12px;padding:2px 12px}
+.title{text-align:center;margin:0 0 16px;padding:0 120px}
+.title h1{display:inline;margin:0;font-family:Fredoka;font-weight:700;font-size:54px;line-height:1.08;color:var(--navy);text-transform:uppercase;letter-spacing:.5px;
+  background:linear-gradient(transparent 58%,var(--hl) 58%,var(--hl) 92%,transparent 92%);-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 10px}
+.title .sub{display:block;margin-top:8px;font-weight:700;font-size:18px;color:#5a5f80}
+.grid{position:relative;display:grid;grid-template-columns:1fr .62fr .62fr 1fr;grid-template-rows:auto auto auto auto;gap:22px 22px}
+#arrows{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:3;overflow:visible}
+.box{position:relative;z-index:1;background:var(--bg);border:3px solid var(--bd);border-radius:24px;padding:12px 16px 12px}
+.box h2{display:flex;align-items:center;gap:10px;margin:0 0 8px;font-family:Fredoka;font-weight:600;font-size:29px;line-height:1.05;color:var(--navy)}
+.box h2 .ic{font-size:38px;line-height:1;filter:drop-shadow(1px 2px 0 #0001)}
+.box h2 .u{background:var(--hi);border-radius:16px;padding:2px 12px 3px}
+.box ul{margin:0;padding:0 0 0 22px}
+.box li{margin:3px 0}
+.box li::marker{color:var(--navy);font-size:20px}
+.box b{font-weight:700;color:#11163a}
+.kt{margin-top:9px;font-size:15.5px}
+.kt span{font-weight:700;background:var(--hi);border-radius:10px;padding:1px 8px;color:var(--navy)}
+.green{--bg:#f0faef;--bd:#7cc57f;--hi:#cdeec9}.blue{--bg:#eef5ff;--bd:#6aa3ea;--hi:#cfe2ff}.purple{--bg:#f5f0ff;--bd:#a58ce0;--hi:#e2d6ff}
+.orange{--bg:#fff3ea;--bd:#f0a46c;--hi:#ffdcc2}.yellow{--bg:#fffae6;--bd:#f2c94c;--hi:#ffeaa0}.sky{--bg:#eef6ff;--bd:#5b9be6;--hi:#cfe2ff}
+.causes{grid-column:1/3;grid-row:1}.events{grid-column:3/5;grid-row:1}
+.people{grid-column:1;grid-row:2}.ideas{grid-column:4;grid-row:2}
+.effects{grid-column:1/3;grid-row:3}.matters{grid-column:3/5;grid-row:3}
+/* centre cloud */
+.hub{grid-column:2/4;grid-row:2;position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px 40px 66px;margin:-30px -6px}
+.hub svg.cloud{position:absolute;inset:0;width:100%;height:100%;z-index:-1;overflow:visible}
+.hub h3{margin:0;font-family:Fredoka;font-weight:700;font-size:44px;line-height:1;color:var(--navy)}
+.swoosh{display:block;width:200px;height:14px;margin:4px auto 10px}
+.hub .pic{position:relative;margin:2px 0 10px}
+.hub img{display:block;width:140px;height:150px;object-fit:cover;background:#fff;border:6px solid #fff;border-bottom-width:14px;border-radius:4px;box-shadow:2px 4px 10px #0003;transform:rotate(-3deg)}
+.hub svg.sketch{display:block;width:214px;height:205px;margin:-10px 0 0;overflow:visible}
+.ktl{width:88%}
+.ktl .ban{display:inline-block;font-family:Fredoka;font-weight:600;font-size:17px;letter-spacing:1px;color:var(--navy);background:#dbe9ff;border:2.5px solid #6d9ee8;padding:1px 18px;border-radius:6px}
+.ktl .row{position:relative;display:flex;justify-content:space-between;margin-top:12px}
+.ktl .row:before{content:"";position:absolute;left:5%;right:5%;top:7px;border-top:3px solid var(--navy)}
+.ktl .d{position:relative;flex:1;font-size:14.5px;line-height:1.1;padding:21px 4px 0}
+.ktl .d:before{content:"";position:absolute;top:0;left:50%;margin-left:-8px;width:16px;height:16px;border-radius:50%;background:var(--navy)}
+.ktl .d b{display:block;font-size:16px}
+/* common mistakes */
+.mist{grid-column:1/5;grid-row:4;display:flex;align-items:center;gap:16px;background:#fff1ef;border:3px solid #e8776b;border-radius:24px;padding:12px 18px;position:relative;z-index:1}
+.mist .h{display:flex;align-items:center;gap:10px;font-family:Fredoka;font-weight:600;font-size:30px;line-height:1;color:#b3261e;flex:none;padding-right:16px;border-right:2.5px solid #e8776b99}
+.mist .h .ic{font-size:42px}
+.mist ul{flex:1;margin:0;padding-left:20px;font-size:16px}.mist li{margin:3px 0}.mist li::marker{color:#c0392b}
+.mist .art{font-size:50px;flex:none}
+.foot{margin-top:12px;font-family:Nunito,sans-serif;font-size:11.5px;color:#7a7a8a;text-align:center}
+/* ---------- go deeper ---------- */
+.deep{width:1000px;max-width:100%;margin:0 auto 40px;display:grid;grid-template-columns:1.15fr 1fr;gap:20px;font-family:Nunito,sans-serif;font-size:16px;line-height:1.45}
+.deep h2{grid-column:1/3;margin:6px 0 0;font-family:Fredoka;font-weight:700;font-size:32px;text-align:center;color:var(--navy)}
+.card{background:#fff;border:3px solid var(--navy);border-radius:22px;padding:14px 18px;box-shadow:4px 4px 0 var(--navy)}
+.card h3{margin:0 0 8px;font-family:Fredoka;font-weight:600;font-size:24px;color:var(--navy)}
+.card .sub{font-size:14px;color:#555;margin-bottom:4px}
+.lw{border:2px solid #23264a22;border-radius:14px;padding:8px 12px;margin:8px 0;background:#fffbea}
+.lw q{display:block;font-family:"Comic Neue",sans-serif;font-weight:700;font-size:17px;line-height:1.35;margin:2px 0}
+.lw small{color:#555}
+.ask{margin-top:10px;padding:10px 12px;border-radius:14px;background:var(--navy);color:#fff}
+.think ol{margin:0;padding-left:22px}.think li{margin:6px 0}
+.quiz .qq{margin:10px 0}.quiz .qq p{margin:0 0 6px;font-weight:800}
+.quiz button{display:block;width:100%;text-align:left;margin:5px 0;padding:8px 14px;border:2px solid #23264a44;border-radius:30px;background:#fff;font:inherit;cursor:pointer}
+.quiz button:hover{border-color:var(--navy)}
+.quiz button.ok{background:#e3f6e4;border-color:#2f9e44}.quiz button.no{background:#ffe6ee;border-color:#d6336c}
+.quiz .fb{font-size:14px;color:#555;min-height:1.2em}
+.src{font-size:13.5px;color:#555}.src li{margin:3px 0}
+.wide{grid-column:1/-1}
+/* ---------- phones ---------- */
+@media screen and (max-width:900px){
+  .sheet{padding:16px 12px;border-radius:0}.maptag{position:static;display:inline-block;margin-bottom:8px}
+  .title{padding:0}.title h1{font-size:34px}
+  .grid{grid-template-columns:1fr;gap:16px}#arrows{display:none}
+  .grid>*{grid-column:1!important;grid-row:auto!important}.hub{order:-1;margin:0;padding:50px 40px 60px}
+  .mist{flex-direction:column;align-items:flex-start}.mist .h{border:none}.mist .art{display:none}
+  .deep{grid-template-columns:1fr;padding:0 12px}.deep h2{grid-column:1}
+}
+/* ---------- print: one portrait page ---------- */
+@page{size:letter portrait;margin:.25in}
+@media print{
+  html,body{background:#fff}.bar,.deep{display:none!important}
+  .sheet{width:1000px;max-width:none;margin:0;box-shadow:none;zoom:.72;padding-top:14px;padding-bottom:10px}.grid{gap:16px 20px}.title{margin-bottom:12px}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<div class="bar">
+  
+  
+  <a href="#deeper">🔍 Go deeper</a>
+  <a href="../">🗺 All maps</a>
+  <button type="button" class="main" onclick="print()">🖨 Print this map</button>
+</div>
+
+<div class="sheet">
+  <div class="maptag">Unit 2 · Day 1</div>
+  <div class="title"><h1>What Makes a Civilization?</h1><span class="sub">Unit 2 launch · the first cities, c. 3500 BCE · who decides what counts?</span></div>
+  <div class="grid" id="grid">
+    <svg id="arrows" aria-hidden="true"></svg>
+    <section class="box green causes" data-a="1"><h2><span class="ic">🌾</span><span class="u">Causes</span></h2><ul><li>Farming produced a <b>surplus</b>: more food than farmers needed.</li><li>Extra food let some people do <b>other jobs</b>: priests, scribes, potters, soldiers.</li><li>Villages near rivers grew into the first <b>cities</b>, like Uruk in Mesopotamia.</li></ul><div class="kt"><span>Key terms:</span> surplus, agriculture, urbanization</div></section>
+    <section class="box blue events" data-a="1"><h2><span class="ic">🗓️</span><span class="u">Key events</span></h2><ul><li><b>c. 10,000 BCE:</b> farming begins in Southwest Asia.</li><li><b>c. 3500 BCE:</b> Uruk grows into one of the first true cities.</li><li><b>c. 3200 BCE:</b> writing appears in Mesopotamia, then soon in Egypt.</li><li><b>1950:</b> archaeologist V. Gordon Childe lists the features of an &quot;urban revolution.&quot;</li></ul><div class="kt"><span>Key terms:</span> Neolithic Revolution, Uruk, writing</div></section>
+    <section class="box purple people" data-a="1"><h2><span class="ic">🧑‍🌾</span><span class="u">Key people</span></h2><ul><li><b>Farmers</b>: grew the surplus everything else depended on.</li><li><b>Priests and rulers</b>: organized labor, stored grain and led worship.</li><li><b>Scribes</b>: kept records once writing was invented.</li></ul><div class="kt"><span>Key terms:</span> specialization, institution</div></section>
+    <div class="hub" id="hub">
+      <svg class="cloud" id="cloud" aria-hidden="true"></svg>
+      <h3>What Makes a<br>Civilization?</h3>
+      <svg class="swoosh" viewBox="0 0 200 14" aria-hidden="true"><path d="M4 9 C50 2 120 2 196 7" fill="none" stroke="#ffd43b" stroke-width="7" stroke-linecap="round"/></svg>
+      <svg class="sketch" viewBox="0 0 240 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Sketch of an early walled city with a stepped temple and fields"><defs><filter id="rough" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="2.6"/></filter></defs><ellipse cx="120" cy="217" rx="78" ry="8" fill="#2a2d4f" opacity=".12"/><g filter="url(#rough)" stroke-linejoin="round" stroke-linecap="round"><path d="M14 196 L226 196 L226 214 L14 214 Z" fill="#b7d98c" stroke="#2a2d4f" stroke-width="2.4"/><path d="M20 198 l6 12" stroke="#6f9e4c" stroke-width="2"/><path d="M34 198 l6 12" stroke="#6f9e4c" stroke-width="2"/><path d="M48 198 l6 12" stroke="#6f9e4c" stroke-width="2"/><path d="M62 198 l6 12" stroke="#6f9e4c" stroke-width="2"/><path d="M76 198 l6 12" stroke="#6f9e4c" stroke-width="2"/><path d="M90 198 l6 12" stroke="#6f9e4c" stroke-width="2"/><path d="M104 198 l6 12" stroke="#6f9e4c" stroke-width="2"/><path d="M118 198 l6 12" stroke="#6f9e4c" stroke-width="2"/><path d="M132 198 l6 12" stroke="#6f9e4c" stroke-width="2"/><path d="M146 198 l6 12" stroke="#6f9e4c" stroke-width="2"/><path d="M160 198 l6 12" stroke="#6f9e4c" stroke-width="2"/><path d="M174 198 l6 12" stroke="#6f9e4c" stroke-width="2"/><path d="M188 198 l6 12" stroke="#6f9e4c" stroke-width="2"/><path d="M202 198 l6 12" stroke="#6f9e4c" stroke-width="2"/><path d="M216 198 l6 12" stroke="#6f9e4c" stroke-width="2"/><path d="M28 196 L28 122 L212 122 L212 196" fill="#efd4a6" stroke="#2a2d4f" stroke-width="2.8"/><rect x="26" y="114" width="9" height="9" fill="#efd4a6" stroke="#2a2d4f" stroke-width="2"/><rect x="42" y="114" width="9" height="9" fill="#efd4a6" stroke="#2a2d4f" stroke-width="2"/><rect x="58" y="114" width="9" height="9" fill="#efd4a6" stroke="#2a2d4f" stroke-width="2"/><rect x="74" y="114" width="9" height="9" fill="#efd4a6" stroke="#2a2d4f" stroke-width="2"/><rect x="90" y="114" width="9" height="9" fill="#efd4a6" stroke="#2a2d4f" stroke-width="2"/><rect x="106" y="114" width="9" height="9" fill="#efd4a6" stroke="#2a2d4f" stroke-width="2"/><rect x="122" y="114" width="9" height="9" fill="#efd4a6" stroke="#2a2d4f" stroke-width="2"/><rect x="138" y="114" width="9" height="9" fill="#efd4a6" stroke="#2a2d4f" stroke-width="2"/><rect x="154" y="114" width="9" height="9" fill="#efd4a6" stroke="#2a2d4f" stroke-width="2"/><rect x="170" y="114" width="9" height="9" fill="#efd4a6" stroke="#2a2d4f" stroke-width="2"/><rect x="186" y="114" width="9" height="9" fill="#efd4a6" stroke="#2a2d4f" stroke-width="2"/><rect x="202" y="114" width="9" height="9" fill="#efd4a6" stroke="#2a2d4f" stroke-width="2"/><rect x="73.25" y="151.9" width="93.5" height="22.099999999999998" fill="#c98a52" stroke="#2a2d4f" stroke-width="2.6"/><rect x="86.0" y="131.5" width="68.0" height="20.4" fill="#d89a60" stroke="#2a2d4f" stroke-width="2.6"/><rect x="97.9" y="112.80000000000001" width="44.199999999999996" height="18.7" fill="#c98a52" stroke="#2a2d4f" stroke-width="2.6"/><rect x="108.1" y="100.9" width="23.8" height="11.9" fill="#e8b878" stroke="#2a2d4f" stroke-width="2.4"/><path d="M113.2 174 L113.2 112.80000000000001 L126.8 112.80000000000001 L126.8 174" fill="#b87a44" stroke="#2a2d4f" stroke-width="2"/><path d="M113.2 167.2 L126.8 167.2" stroke="#2a2d4f" stroke-width="1.2"/><path d="M113.2 160.4 L126.8 160.4" stroke="#2a2d4f" stroke-width="1.2"/><path d="M113.2 153.6 L126.8 153.6" stroke="#2a2d4f" stroke-width="1.2"/><path d="M113.2 146.8 L126.8 146.8" stroke="#2a2d4f" stroke-width="1.2"/><path d="M113.2 140.0 L126.8 140.0" stroke="#2a2d4f" stroke-width="1.2"/><path d="M113.2 133.2 L126.8 133.2" stroke="#2a2d4f" stroke-width="1.2"/><path d="M113.2 126.4 L126.8 126.4" stroke="#2a2d4f" stroke-width="1.2"/><path d="M113.2 119.6 L126.8 119.6" stroke="#2a2d4f" stroke-width="1.2"/><rect x="40" y="176" width="26" height="20" fill="#e2b680" stroke="#2a2d4f" stroke-width="2.2"/><rect x="50.0" y="187" width="6" height="9" fill="#7a5230" stroke="#2a2d4f" stroke-width="1.4"/><rect x="70" y="180" width="22" height="16" fill="#d9a96f" stroke="#2a2d4f" stroke-width="2.2"/><rect x="78.0" y="187" width="6" height="9" fill="#7a5230" stroke="#2a2d4f" stroke-width="1.4"/><rect x="160" y="178" width="24" height="18" fill="#e2b680" stroke="#2a2d4f" stroke-width="2.2"/><rect x="169.0" y="187" width="6" height="9" fill="#7a5230" stroke="#2a2d4f" stroke-width="1.4"/><rect x="188" y="181" width="20" height="15" fill="#d9a96f" stroke="#2a2d4f" stroke-width="2.2"/><rect x="195.0" y="187" width="6" height="9" fill="#7a5230" stroke="#2a2d4f" stroke-width="1.4"/><path d="M108 196 L108 174 Q120 164 132 174 L132 196 Z" fill="#7a5230" stroke="#2a2d4f" stroke-width="2.2"/><circle cx="206" cy="40" r="15" fill="#ffd54a" stroke="#2a2d4f" stroke-width="2.2"/><path d="M225.0 40.0 L232.0 40.0" stroke="#2a2d4f" stroke-width="2"/><path d="M219.44037711417678 53.429678441001954 L224.3920949983472 58.37745470873951" stroke="#2a2d4f" stroke-width="2"/><path d="M206.01513020750394 58.999993975704854 L206.02070449447908 65.9999917562277" stroke="#2a2d4f" stroke-width="2"/><path d="M192.5810287484199 53.45106726432021 L187.63719723467986 58.40672362485924" stroke="#2a2d4f" stroke-width="2"/><path d="M187.00002409717675 40.03026040541325 L180.00003297508397 40.04140897582866" stroke="#2a2d4f" stroke-width="2"/><path d="M192.5382511153468 26.591744447298943 L187.5786594210009 21.651860822619604" stroke="#2a2d4f" stroke-width="2"/><path d="M205.95460941586666 21.00005421863336 L205.9378865690807 14.000074193919332" stroke="#2a2d4f" stroke-width="2"/><path d="M219.39753135116004 26.52757803159788 L224.33346395421898 21.564054148502365" stroke="#2a2d4f" stroke-width="2"/><path d="M30 33 Q31.5 38.5 37 40 Q31.5 41.5 30 47 Q28.5 41.5 23 40 Q28.5 38.5 30 33Z" fill="#ffc940" stroke="#2a2d4f" stroke-width="1.4"/><path d="M60 85 Q61.5 88.5 65 90 Q61.5 91.5 60 95 Q58.5 91.5 55 90 Q58.5 88.5 60 85Z" fill="#ffc940" stroke="#2a2d4f" stroke-width="1.4"/><path d="M220 196 Q221.4 175.0 220 156.8" fill="none" stroke="#8a6a20" stroke-width="2.4"/><ellipse cx="216.5" cy="177.8" rx="2.8" ry="4.8999999999999995" transform="rotate(-30 216.5 177.8)" fill="#f3c450" stroke="#2a2d4f" stroke-width="1.3"/><ellipse cx="223.5" cy="177.8" rx="2.8" ry="4.8999999999999995" transform="rotate(30 223.5 177.8)" fill="#f3c450" stroke="#2a2d4f" stroke-width="1.3"/><ellipse cx="216.5" cy="172.9" rx="2.8" ry="4.8999999999999995" transform="rotate(-30 216.5 172.9)" fill="#f3c450" stroke="#2a2d4f" stroke-width="1.3"/><ellipse cx="223.5" cy="172.9" rx="2.8" ry="4.8999999999999995" transform="rotate(30 223.5 172.9)" fill="#f3c450" stroke="#2a2d4f" stroke-width="1.3"/><ellipse cx="216.5" cy="168.0" rx="2.8" ry="4.8999999999999995" transform="rotate(-30 216.5 168.0)" fill="#f3c450" stroke="#2a2d4f" stroke-width="1.3"/><ellipse cx="223.5" cy="168.0" rx="2.8" ry="4.8999999999999995" transform="rotate(30 223.5 168.0)" fill="#f3c450" stroke="#2a2d4f" stroke-width="1.3"/><ellipse cx="216.5" cy="163.10000000000002" rx="2.8" ry="4.8999999999999995" transform="rotate(-30 216.5 163.10000000000002)" fill="#f3c450" stroke="#2a2d4f" stroke-width="1.3"/><ellipse cx="223.5" cy="163.10000000000002" rx="2.8" ry="4.8999999999999995" transform="rotate(30 223.5 163.10000000000002)" fill="#f3c450" stroke="#2a2d4f" stroke-width="1.3"/><ellipse cx="216.5" cy="158.20000000000002" rx="2.8" ry="4.8999999999999995" transform="rotate(-30 216.5 158.20000000000002)" fill="#f3c450" stroke="#2a2d4f" stroke-width="1.3"/><ellipse cx="223.5" cy="158.20000000000002" rx="2.8" ry="4.8999999999999995" transform="rotate(30 223.5 158.20000000000002)" fill="#f3c450" stroke="#2a2d4f" stroke-width="1.3"/></g></svg>
+      <div class="ktl"><span class="ban">KEY TIMELINE</span><div class="row"><div class="d"><b>c. 10,000 BCE</b>farming begins</div><div class="d"><b>c. 3500 BCE</b>first cities</div><div class="d"><b>c. 3200 BCE</b>writing</div></div></div>
+    </div>
+    <section class="box orange ideas" data-a="1"><h2><span class="ic">🧩</span><span class="u">Civilization: Key features</span></h2><ul><li><b>Cities</b> and <b>organized government</b>.</li><li><b>Organized religion</b>, <b>specialized jobs</b> and <b>social classes</b>.</li><li><b>Writing</b> or record-keeping, plus <b>public works</b> and art.</li></ul><div class="kt"><span>Key terms:</span> civilization, hierarchy, institution</div></section>
+    <section class="box yellow effects" data-a="1"><h2><span class="ic">🏛️</span><span class="u">Effects</span></h2><ul><li>Bigger, more organized societies could build walls, canals and temples.</li><li>Power and wealth became <b>unequal</b>: classes formed.</li><li>Writing let people keep laws, taxes and history.</li></ul><div class="kt"><span>Key terms:</span> social class, public works</div></section>
+    <section class="box sky matters" data-a="1"><h2><span class="ic">🔍</span><span class="u">Why it matters</span></h2><ul><li>Gives us <b>tools to compare</b> societies across the world.</li><li>But the checklist was written by scholars looking at societies like their own.</li><li>&quot;Civilization&quot; describes a <b>type of society</b>, not a ranking of people.</li></ul><div class="kt"><span>Key terms:</span> bias, perspective, comparison</div></section>
+    <div class="mist"><div class="h"><span class="ic">⚠️</span>Common<br>mistakes</div><ul><li>Thinking &quot;civilized&quot; means <b>better</b> (it means a complex society with cities, not a superior people).</li><li>Thinking societies without cities were <b>primitive</b> (nomads and villagers had complex knowledge and trade).</li><li>Mixing up <b>observation</b> (&quot;there is a wall&quot;) and <b>inference</b> (&quot;they were at war&quot;).</li></ul><div class="art">🏙️</div></div>
+  </div>
+  <div class="foot">WolfOS Mind Maps · World Studies · Unit 2 · Mr. Wolfinger · Sources: Trigger (2003); Childe (1950); Liverani (2006).</div>
+</div>
+
+<div class="deep" id="deeper">
+  <h2>🔍 Go deeper</h2>
+  
+  <div style="display:grid;gap:20px;align-content:start">
+    <div class="card think"><h3>🧠 Think like a historian</h3><ol><li><b>Sourcing:</b> Who made the list of &quot;features of civilization,&quot; and when?</li><li><b>Close reading:</b> Which feature do you think is most essential? Why?</li><li><b>Perspective:</b> The Inca ran an empire with knotted-string records (quipu), not writing. Does the checklist fit them?</li><li><b>Connect:</b> Which of the features does Chicago have today?</li></ol></div>
+    <div class="card quiz"><h3>✅ Quick check</h3><div id="quiz"></div></div>
+  </div>
+  <div class="card src wide"><h3 style="font-size:20px">Sources</h3><ul><li>Bruce G. Trigger, <i>Understanding Early Civilizations: A Comparative Study</i> (Cambridge University Press, 2003).</li><li>V. Gordon Childe, &quot;The Urban Revolution,&quot; <i>Town Planning Review</i> 21, no. 1 (1950): 3–17.</li><li>Mario Liverani, <i>Uruk: The First City</i> (Equinox, 2006).</li></ul></div>
+  
+</div>
+
+<script>
+(() => {
+  const NS = 'http://www.w3.org/2000/svg', grid = document.getElementById('grid'), arrows = document.getElementById('arrows'), hub = document.getElementById('hub'), cloud = document.getElementById('cloud');
+  const el = (n, a) => { const e = document.createElementNS(NS, n); for (const k in a) e.setAttribute(k, a[k]); return e; };
+  function drawCloud() {
+    const w = hub.offsetWidth, h = hub.offsetHeight; cloud.setAttribute('viewBox', `0 0 ${w} ${h}`); cloud.innerHTML = '';
+    const cx = w / 2, cy = h / 2, rx = w / 2 - 16, ry = h / 2 - 16, N = 20; let d = '';
+    for (let i = 0; i <= N; i++) { const t = -Math.PI / 2 + i * 2 * Math.PI / N, x = cx + rx * Math.cos(t), y = cy + ry * Math.sin(t);
+      if (!i) d = `M${x} ${y}`; else { const t0 = t - 2 * Math.PI / N, r = Math.hypot(x - cx - rx * Math.cos(t0), y - cy - ry * Math.sin(t0)) * (0.55 + 0.05 * Math.sin(i * 1.7)); d += ` A${r} ${r} 0 0 1 ${x} ${y}`; } }
+    cloud.append(el('path', { d, fill: '#fff8d8', stroke: '#f4c95d', 'stroke-width': 4, 'stroke-linejoin': 'round', style: 'filter:drop-shadow(0 0 10px #ffe9a8)' }));
+  }
+  function drawArrows() {
+    if (getComputedStyle(arrows).display === 'none') return;
+    const G = grid.getBoundingClientRect(), H = hub.getBoundingClientRect(); arrows.setAttribute('viewBox', `0 0 ${G.width} ${G.height}`); arrows.innerHTML = '';
+    const defs = el('defs', {}); arrows.append(defs);
+    const hc = { x: (H.left + H.right) / 2 - G.left, y: (H.top + H.bottom) / 2 - G.top }, hrx = H.width / 2 - 22, hry = H.height / 2 - 22;
+    grid.querySelectorAll('[data-a]').forEach((b, i) => {
+      const col = getComputedStyle(b).getPropertyValue('--bd').trim(), r = b.getBoundingClientRect();
+      const m = el('marker', { id: 'ah' + i, viewBox: '0 0 10 10', refX: 7, refY: 5, markerWidth: 5, markerHeight: 5, orient: 'auto' });
+      m.append(el('path', { d: 'M0 0L10 5L0 10z', fill: col })); defs.append(m);
+      const L = r.left - G.left, R = r.right - G.left, T = r.top - G.top, B = r.bottom - G.top; let sx, sy;
+      if (R < H.left - G.left + 30) { sx = R + 4; sy = Math.min(B - 40, Math.max(T + 40, hc.y)); }          // left column box
+      else if (L > H.right - G.left - 30) { sx = L - 4; sy = Math.min(B - 40, Math.max(T + 40, hc.y)); }     // right column box
+      else if (B < H.top - G.top + 40) { sx = (L + R) / 2 < hc.x ? R - 60 : L + 60; sy = B + 4; }           // top row
+      else { sx = (L + R) / 2 < hc.x ? R - 60 : L + 60; sy = T - 4; }                                       // bottom row
+      const a = Math.atan2(sy - hc.y, sx - hc.x), ex = hc.x + hrx * Math.cos(a), ey = hc.y + hry * Math.sin(a);
+      const mx = (sx + ex) / 2 - (ey - sy) * 0.25, my = (sy + ey) / 2 + (ex - sx) * 0.25;
+      arrows.append(el('path', { d: `M${sx} ${sy} Q${mx} ${my} ${ex} ${ey}`, fill: 'none', stroke: col, 'stroke-width': 3.5, 'stroke-linecap': 'round', 'marker-end': `url(#ah${i})` }));
+    });
+  }
+  const redraw = () => { drawCloud(); drawArrows(); };
+  addEventListener('resize', redraw); addEventListener('load', redraw); addEventListener('beforeprint', redraw); addEventListener('afterprint', redraw);
+  if (document.fonts) document.fonts.ready.then(redraw); redraw();
+  const Q = [["What made specialized jobs possible?", ["A food surplus", "Rain every day", "Coins", "Railroads"], 0, "Extra food meant not everyone had to farm."], ["Which is an inference, not an observation?", ["The city has a wall", "The houses are mud brick", "The people feared attack", "There is a temple"], 2, "A wall is what we see; fear of attack is what we conclude from it."], ["Why do some historians question the civilization checklist?", ["It is too short", "It can make societies unlike Europe's look 'less advanced'", "It was written in cuneiform", "It only lists rivers"], 1, "Definitions reflect the people who wrote them."]], qz = document.getElementById('quiz');
+  Q.forEach(([q, opts, ok, why]) => { const d = document.createElement('div'); d.className = 'qq'; const p = document.createElement('p'); p.textContent = q; d.append(p);
+    const fb = document.createElement('div'); fb.className = 'fb';
+    opts.forEach((o, i) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = o;
+      b.onclick = () => { d.querySelectorAll('button').forEach(x => x.classList.remove('ok', 'no')); b.classList.add(i === ok ? 'ok' : 'no'); fb.textContent = (i === ok ? 'Yes! ' : 'Not quite. ') + why; }; d.append(b); });
+    d.append(fb); qz.append(d); });
+})();
+</script>
+</body>
+</html>
