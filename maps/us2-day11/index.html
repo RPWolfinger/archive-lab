@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unit 2 · Day 11: Slavery and Racialized Law · WolfOS Mind Maps</title>
+<style>
+@font-face{font-family:Fredoka;font-weight:600;src:url(../fonts/fredoka-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Fredoka;font-weight:700;src:url(../fonts/fredoka-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Comic Neue";font-weight:400;src:url(../fonts/comic-neue-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Comic Neue";font-weight:700;src:url(../fonts/comic-neue-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:Nunito;font-weight:400;src:url(../fonts/nunito-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Nunito;font-weight:800;src:url(../fonts/nunito-latin-800-normal.woff2) format("woff2")}
+:root{--navy:#1d2a66;--ink:#23264a;--hl:#ffe066}
+*{box-sizing:border-box}
+html{background:#efeae0}
+body{margin:0;color:var(--ink);font-family:"Comic Neue","Comic Sans MS",system-ui,sans-serif;font-size:17px;line-height:1.25}
+.bar{display:flex;gap:10px;align-items:center;justify-content:center;flex-wrap:wrap;padding:12px;font-family:Nunito,sans-serif;font-weight:800;font-size:14px}
+.bar a,.bar button{font:inherit;color:var(--navy);background:#fff;border:2px solid var(--navy);border-radius:30px;padding:7px 16px;cursor:pointer;text-decoration:none;box-shadow:2px 3px 0 var(--navy)}
+.bar button.main{background:var(--hl)}
+/* ---------- poster ---------- */
+.sheet{position:relative;width:1000px;max-width:100%;margin:0 auto 30px;background:#fffdf7;border-radius:8px;padding:20px 24px 18px;box-shadow:0 8px 30px #0002}
+.maptag{position:absolute;left:22px;top:22px;font-family:Fredoka;font-weight:600;font-size:20px;color:var(--navy);background:#dbe9ff;border:2.5px solid #6d9ee8;border-radius:12px;padding:2px 12px}
+.title{text-align:center;margin:0 0 16px;padding:0 150px}
+.title h1{display:inline;margin:0;font-family:Fredoka;font-weight:700;font-size:54px;line-height:1.08;color:var(--navy);text-transform:uppercase;letter-spacing:.5px;
+  background:linear-gradient(transparent 58%,var(--hl) 58%,var(--hl) 92%,transparent 92%);-webkit-box-decoration-break:clone;box-decoration-break:clone;padding:0 10px}
+.title .sub{display:block;margin-top:8px;font-weight:700;font-size:18px;color:#5a5f80}
+.grid{position:relative;display:grid;grid-template-columns:1fr .62fr .62fr 1fr;grid-template-rows:auto auto auto auto;gap:22px 22px}
+#arrows{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;z-index:3;overflow:visible}
+.box{position:relative;z-index:1;background:var(--bg);border:3px solid var(--bd);border-radius:24px;padding:12px 16px 12px}
+.box h2{display:flex;align-items:center;gap:10px;margin:0 0 8px;font-family:Fredoka;font-weight:600;font-size:29px;line-height:1.05;color:var(--navy)}
+.box h2 .ic{font-size:38px;line-height:1;filter:drop-shadow(1px 2px 0 #0001)}
+.box h2 .u{background:var(--hi);border-radius:16px;padding:2px 12px 3px}
+.box ul{margin:0;padding:0 0 0 22px}
+.box li{margin:3px 0}
+.box li::marker{color:var(--navy);font-size:20px}
+.box b{font-weight:700;color:#11163a}
+.kt{margin-top:9px;font-size:15.5px}
+.kt span{font-weight:700;background:var(--hi);border-radius:10px;padding:1px 8px;color:var(--navy)}
+.green{--bg:#f0faef;--bd:#7cc57f;--hi:#cdeec9}.blue{--bg:#eef5ff;--bd:#6aa3ea;--hi:#cfe2ff}.purple{--bg:#f5f0ff;--bd:#a58ce0;--hi:#e2d6ff}
+.orange{--bg:#fff3ea;--bd:#f0a46c;--hi:#ffdcc2}.yellow{--bg:#fffae6;--bd:#f2c94c;--hi:#ffeaa0}.sky{--bg:#eef6ff;--bd:#5b9be6;--hi:#cfe2ff}
+.causes{grid-column:1/3;grid-row:1}.events{grid-column:3/5;grid-row:1}
+.people{grid-column:1;grid-row:2}.ideas{grid-column:4;grid-row:2}
+.effects{grid-column:1/3;grid-row:3}.matters{grid-column:3/5;grid-row:3}
+/* centre cloud */
+.hub{grid-column:2/4;grid-row:2;position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:40px 40px 66px;margin:-30px -6px}
+.hub svg.cloud{position:absolute;inset:0;width:100%;height:100%;z-index:-1;overflow:visible}
+.hub h3{margin:0;font-family:Fredoka;font-weight:700;font-size:44px;line-height:1;color:var(--navy)}
+.swoosh{display:block;width:200px;height:14px;margin:4px auto 10px}
+.hub .pic{position:relative;margin:2px 0 10px}
+.hub img{display:block;width:140px;height:150px;object-fit:cover;background:#fff;border:6px solid #fff;border-bottom-width:14px;border-radius:4px;box-shadow:2px 4px 10px #0003;transform:rotate(-3deg)}
+.hub svg.sketch{display:block;width:214px;height:205px;margin:-10px 0 0;overflow:visible}
+.ktl{width:88%}
+.ktl .ban{display:inline-block;font-family:Fredoka;font-weight:600;font-size:17px;letter-spacing:1px;color:var(--navy);background:#dbe9ff;border:2.5px solid #6d9ee8;padding:1px 18px;border-radius:6px}
+.ktl .row{position:relative;display:flex;justify-content:space-between;margin-top:12px}
+.ktl .row:before{content:"";position:absolute;left:5%;right:5%;top:7px;border-top:3px solid var(--navy)}
+.ktl .d{position:relative;flex:1;font-size:14.5px;line-height:1.1;padding:21px 4px 0}
+.ktl .d:before{content:"";position:absolute;top:0;left:50%;margin-left:-8px;width:16px;height:16px;border-radius:50%;background:var(--navy)}
+.ktl .d b{display:block;font-size:16px}
+/* common mistakes */
+.mist{grid-column:1/5;grid-row:4;display:flex;align-items:center;gap:16px;background:#fff1ef;border:3px solid #e8776b;border-radius:24px;padding:12px 18px;position:relative;z-index:1}
+.mist .h{display:flex;align-items:center;gap:10px;font-family:Fredoka;font-weight:600;font-size:30px;line-height:1;color:#b3261e;flex:none;padding-right:16px;border-right:2.5px solid #e8776b99}
+.mist .h .ic{font-size:42px}
+.mist ul{flex:1;margin:0;padding-left:20px;font-size:16px}.mist li{margin:3px 0}.mist li::marker{color:#c0392b}
+.mist .art{font-size:50px;flex:none}
+.foot{margin-top:12px;font-family:Nunito,sans-serif;font-size:11.5px;color:#7a7a8a;text-align:center}
+/* ---------- go deeper ---------- */
+.deep{width:1000px;max-width:100%;margin:0 auto 40px;display:grid;grid-template-columns:1.15fr 1fr;gap:20px;font-family:Nunito,sans-serif;font-size:16px;line-height:1.45}
+.deep h2{grid-column:1/3;margin:6px 0 0;font-family:Fredoka;font-weight:700;font-size:32px;text-align:center;color:var(--navy)}
+.card{background:#fff;border:3px solid var(--navy);border-radius:22px;padding:14px 18px;box-shadow:4px 4px 0 var(--navy)}
+.card h3{margin:0 0 8px;font-family:Fredoka;font-weight:600;font-size:24px;color:var(--navy)}
+.card .sub{font-size:14px;color:#555;margin-bottom:4px}
+.lw{border:2px solid #23264a22;border-radius:14px;padding:8px 12px;margin:8px 0;background:#fffbea}
+.lw q{display:block;font-family:"Comic Neue",sans-serif;font-weight:700;font-size:17px;line-height:1.35;margin:2px 0}
+.lw small{color:#555}
+.ask{margin-top:10px;padding:10px 12px;border-radius:14px;background:var(--navy);color:#fff}
+.think ol{margin:0;padding-left:22px}.think li{margin:6px 0}
+.quiz .qq{margin:10px 0}.quiz .qq p{margin:0 0 6px;font-weight:800}
+.quiz button{display:block;width:100%;text-align:left;margin:5px 0;padding:8px 14px;border:2px solid #23264a44;border-radius:30px;background:#fff;font:inherit;cursor:pointer}
+.quiz button:hover{border-color:var(--navy)}
+.quiz button.ok{background:#e3f6e4;border-color:#2f9e44}.quiz button.no{background:#ffe6ee;border-color:#d6336c}
+.quiz .fb{font-size:14px;color:#555;min-height:1.2em}
+.src{font-size:13.5px;color:#555}.src li{margin:3px 0}
+.wide{grid-column:1/-1}
+/* ---------- phones ---------- */
+@media screen and (max-width:900px){
+  .sheet{padding:16px 12px;border-radius:0}.maptag{position:static;display:inline-block;margin-bottom:8px}
+  .title{padding:0}.title h1{font-size:34px}
+  .grid{grid-template-columns:1fr;gap:16px}#arrows{display:none}
+  .grid>*{grid-column:1!important;grid-row:auto!important}.hub{order:-1;margin:0;padding:50px 40px 60px}
+  .mist{flex-direction:column;align-items:flex-start}.mist .h{border:none}.mist .art{display:none}
+  .deep{grid-template-columns:1fr;padding:0 12px}.deep h2{grid-column:1}
+}
+/* ---------- print: one portrait page ---------- */
+@page{size:letter portrait;margin:.25in}
+@media print{
+  html,body{background:#fff}.bar,.deep{display:none!important}
+  .sheet{width:1000px;max-width:none;margin:0;box-shadow:none;zoom:.72;padding-top:14px;padding-bottom:10px}.grid{gap:16px 20px}.title{margin-bottom:12px}
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+}
+</style>
+</head>
+<body>
+<div class="bar">
+  
+  
+  <a href="#deeper">🔍 Go deeper</a>
+  <a href="../">🗺 All maps</a>
+  <button type="button" class="main" onclick="print()">🖨 Print this map</button>
+</div>
+
+<div class="sheet">
+  <div class="maptag">Unit 2 · Day 11</div>
+  <div class="title"><h1>Slavery and Racialized Law</h1><span class="sub">Virginia · 1640–1705 · how law made slavery permanent and racial</span></div>
+  <div class="grid" id="grid">
+    <svg id="arrows" aria-hidden="true"></svg>
+    <section class="box green causes" data-a="1"><h2><span class="ic">🌿</span><span class="u">Causes</span></h2><ul><li>Planters wanted a <b>permanent, controllable</b> labor force.</li><li>Fewer English servants came after the 1680s.</li><li>Elites feared poor Black and white workers <b>uniting</b> (Bacon&#x27;s Rebellion, 1676).</li></ul><div class="kt"><span>Key terms:</span> labor demand, control</div></section>
+    <section class="box blue events" data-a="1"><h2><span class="ic">🗓️</span><span class="u">Key events</span></h2><ul><li><b>1640:</b> John Punch, an African servant, is sentenced to serve <b>for life</b>.</li><li><b>1662:</b> a child&#x27;s status follows the <b>mother</b>: children of enslaved women are enslaved.</li><li><b>1667:</b> baptism does <b>not</b> free an enslaved person.</li><li><b>1705:</b> the <b>Virginia Slave Codes</b> gather these rules into one system.</li></ul><div class="kt"><span>Key terms:</span> slave code, hereditary status</div></section>
+    <section class="box purple people" data-a="1"><h2><span class="ic">⚖️</span><span class="u">Key people</span></h2><ul><li><b>Virginia&#x27;s General Assembly</b>: the planters who wrote the laws.</li><li><b>John Punch</b>: his 1640 sentence is an early sign of racial difference in law.</li><li><b>Enslaved women</b>: the 1662 law made their children property.</li></ul><div class="kt"><span>Key terms:</span> lawmaker, enslaved, enslaver</div></section>
+    <div class="hub" id="hub">
+      <svg class="cloud" id="cloud" aria-hidden="true"></svg>
+      <h3>Slavery and<br>the Law</h3>
+      <svg class="swoosh" viewBox="0 0 200 14" aria-hidden="true"><path d="M4 9 C50 2 120 2 196 7" fill="none" stroke="#ffd43b" stroke-width="7" stroke-linecap="round"/></svg>
+      <svg class="sketch" viewBox="0 0 240 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Hand-drawn sketch for Slavery and Racialized Law"><defs><filter id="rough" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="2.6"/></filter></defs><ellipse cx="120" cy="217" rx="78" ry="8" fill="#2a2d4f" opacity=".12"/><g filter="url(#rough)" stroke-linejoin="round" stroke-linecap="round"><path d="M48.0 37.0 L150.0 37.0 L168.0 55.0 L168.0 187.0 L48.0 187.0 Z" fill="#fbefcf" stroke="#2a2d4f" stroke-width="2.6"/><path d="M60.0 57.0 L156.0 57.0" stroke="#9a8460" stroke-width="2"/><path d="M60.0 69.0 L142.0 69.0" stroke="#9a8460" stroke-width="2"/><path d="M60.0 81.0 L128.0 81.0" stroke="#9a8460" stroke-width="2"/><path d="M60.0 93.0 L156.0 93.0" stroke="#9a8460" stroke-width="2"/><path d="M60.0 105.0 L142.0 105.0" stroke="#9a8460" stroke-width="2"/><path d="M60.0 117.0 L128.0 117.0" stroke="#9a8460" stroke-width="2"/><path d="M60.0 129.0 L156.0 129.0" stroke="#9a8460" stroke-width="2"/><path d="M60.0 141.0 L142.0 141.0" stroke="#9a8460" stroke-width="2"/><circle cx="150" cy="170" r="15" fill="#c0392b" stroke="#2a2d4f" stroke-width="2.2"/><circle cx="150" cy="170" r="8.25" fill="none" stroke="#7a1f16" stroke-width="1.6"/><path d="M144 185 l-4 14 l8 -6 l4 8 l2 -16" fill="#c0392b" stroke="#2a2d4f" stroke-width="1.4"/><path d="M40 190 Q70 140 104 104 Q90 150 46 186 Z" fill="#fff" stroke="#2a2d4f" stroke-width="2.2"/><path d="M40 190 L90 124" stroke="#2a2d4f" stroke-width="1.4"/><path d="M206 33 Q207.5 38.5 213 40 Q207.5 41.5 206 47 Q204.5 41.5 199 40 Q204.5 38.5 206 33Z" fill="#ffc940" stroke="#2a2d4f" stroke-width="1.4"/><path d="M214 145 Q215.5 148.5 219 150 Q215.5 151.5 214 155 Q212.5 151.5 209 150 Q212.5 148.5 214 145Z" fill="#ffc940" stroke="#2a2d4f" stroke-width="1.4"/></g></svg>
+      <div class="ktl"><span class="ban">KEY TIMELINE</span><div class="row"><div class="d"><b>1640</b>John Punch case</div><div class="d"><b>1662</b>status follows mother</div><div class="d"><b>1705</b>Virginia Slave Codes</div></div></div>
+    </div>
+    <section class="box orange ideas" data-a="1"><h2><span class="ic">📜</span><span class="u">Law: Key ideas</span></h2><ul><li><b>Chattel slavery</b> = people treated as property, for life, inherited.</li><li>Laws drew a <b>color line</b> between Black and white servants.</li><li>Laws protected the <b>power of enslavers</b>, not the enslaved.</li></ul><div class="kt"><span>Key terms:</span> chattel slavery, status, race</div></section>
+    <section class="box yellow effects" data-a="1"><h2><span class="ic">🏛️</span><span class="u">Effects</span></h2><ul><li>Slavery became <b>hereditary</b> and race-based.</li><li>Poor whites were given small privileges to divide them from Black workers.</li><li>These laws shaped U.S. <b>racial inequality</b> for centuries.</li></ul><div class="kt"><span>Key terms:</span> racial hierarchy, legacy</div></section>
+    <section class="box sky matters" data-a="1"><h2><span class="ic">🔍</span><span class="u">Why it matters</span></h2><ul><li>Race was built into law <b>step by step</b>, by choices.</li><li>Shows how institutions can <b>create</b> inequality.</li><li>Primary sources: read the actual <b>words</b> of the laws.</li></ul><div class="kt"><span>Key terms:</span> institutional power, chronology</div></section>
+    <div class="mist"><div class="h"><span class="ic">⚠️</span>Common<br>mistakes</div><ul><li>Thinking slavery in Virginia was <b>fully legal in 1619</b> (laws built it over 80+ years).</li><li>Thinking racism came <b>first</b> and laws just followed (laws and racism grew together).</li><li>Thinking these laws were <b>only about the South</b> (slavery was legal in every colony).</li></ul><div class="art">📜</div></div>
+  </div>
+  <div class="foot">WolfOS Mind Maps · U.S. History · Unit 2 · Mr. Wolfinger · Sources: Morgan (1975); Berlin (1998); J. Morgan (2021); Hening&#x27;s Statutes.</div>
+</div>
+
+<div class="deep" id="deeper">
+  <h2>🔍 Go deeper</h2>
+  
+  <div style="display:grid;gap:20px;align-content:start">
+    <div class="card think"><h3>🧠 Think like a historian</h3><ol><li><b>Close reading:</b> What does the 1662 law say about a child&#x27;s status? Why the mother?</li><li><b>Chronology:</b> Put the laws in order. What changed each time?</li><li><b>Purpose:</b> Who benefited from each law?</li><li><b>Connect:</b> How can laws still create or reduce inequality today?</li></ol></div>
+    <div class="card quiz"><h3>✅ Quick check</h3><div id="quiz"></div></div>
+  </div>
+  <div class="card src wide"><h3 style="font-size:20px">Sources</h3><ul><li>Edmund S. Morgan, <i>American Slavery, American Freedom</i> (W. W. Norton, 1975).</li><li>Ira Berlin, <i>Many Thousands Gone: The First Two Centuries of Slavery in North America</i> (Harvard University Press, 1998).</li><li>Jennifer L. Morgan, <i>Reckoning with Slavery: Gender, Kinship, and Capitalism in the Early Black Atlantic</i> (Duke University Press, 2021).</li><li>William Waller Hening, ed., <i>The Statutes at Large; Being a Collection of All the Laws of Virginia</i> (1809–1823).</li></ul></div>
+  
+</div>
+
+<script>
+(() => {
+  const NS = 'http://www.w3.org/2000/svg', grid = document.getElementById('grid'), arrows = document.getElementById('arrows'), hub = document.getElementById('hub'), cloud = document.getElementById('cloud');
+  const el = (n, a) => { const e = document.createElementNS(NS, n); for (const k in a) e.setAttribute(k, a[k]); return e; };
+  function drawCloud() {
+    const w = hub.offsetWidth, h = hub.offsetHeight; cloud.setAttribute('viewBox', `0 0 ${w} ${h}`); cloud.innerHTML = '';
+    const cx = w / 2, cy = h / 2, rx = w / 2 - 16, ry = h / 2 - 16, N = 20; let d = '';
+    for (let i = 0; i <= N; i++) { const t = -Math.PI / 2 + i * 2 * Math.PI / N, x = cx + rx * Math.cos(t), y = cy + ry * Math.sin(t);
+      if (!i) d = `M${x} ${y}`; else { const t0 = t - 2 * Math.PI / N, r = Math.hypot(x - cx - rx * Math.cos(t0), y - cy - ry * Math.sin(t0)) * (0.55 + 0.05 * Math.sin(i * 1.7)); d += ` A${r} ${r} 0 0 1 ${x} ${y}`; } }
+    cloud.append(el('path', { d, fill: '#fff8d8', stroke: '#f4c95d', 'stroke-width': 4, 'stroke-linejoin': 'round', style: 'filter:drop-shadow(0 0 10px #ffe9a8)' }));
+  }
+  function drawArrows() {
+    if (getComputedStyle(arrows).display === 'none') return;
+    const G = grid.getBoundingClientRect(), H = hub.getBoundingClientRect(); arrows.setAttribute('viewBox', `0 0 ${G.width} ${G.height}`); arrows.innerHTML = '';
+    const defs = el('defs', {}); arrows.append(defs);
+    const hc = { x: (H.left + H.right) / 2 - G.left, y: (H.top + H.bottom) / 2 - G.top }, hrx = H.width / 2 - 22, hry = H.height / 2 - 22;
+    grid.querySelectorAll('[data-a]').forEach((b, i) => {
+      const col = getComputedStyle(b).getPropertyValue('--bd').trim(), r = b.getBoundingClientRect();
+      const m = el('marker', { id: 'ah' + i, viewBox: '0 0 10 10', refX: 7, refY: 5, markerWidth: 5, markerHeight: 5, orient: 'auto' });
+      m.append(el('path', { d: 'M0 0L10 5L0 10z', fill: col })); defs.append(m);
+      const L = r.left - G.left, R = r.right - G.left, T = r.top - G.top, B = r.bottom - G.top; let sx, sy;
+      if (R < H.left - G.left + 30) { sx = R + 4; sy = Math.min(B - 40, Math.max(T + 40, hc.y)); }          // left column box
+      else if (L > H.right - G.left - 30) { sx = L - 4; sy = Math.min(B - 40, Math.max(T + 40, hc.y)); }     // right column box
+      else if (B < H.top - G.top + 40) { sx = (L + R) / 2 < hc.x ? R - 60 : L + 60; sy = B + 4; }           // top row
+      else { sx = (L + R) / 2 < hc.x ? R - 60 : L + 60; sy = T - 4; }                                       // bottom row
+      const a = Math.atan2(sy - hc.y, sx - hc.x), ex = hc.x + hrx * Math.cos(a), ey = hc.y + hry * Math.sin(a);
+      const mx = (sx + ex) / 2 - (ey - sy) * 0.25, my = (sy + ey) / 2 + (ex - sx) * 0.25;
+      arrows.append(el('path', { d: `M${sx} ${sy} Q${mx} ${my} ${ex} ${ey}`, fill: 'none', stroke: col, 'stroke-width': 3.5, 'stroke-linecap': 'round', 'marker-end': `url(#ah${i})` }));
+    });
+  }
+  const redraw = () => { drawCloud(); drawArrows(); };
+  if (location.hash === '#print') addEventListener('load', () => setTimeout(() => { redraw(); print(); }, 900));
+  addEventListener('resize', redraw); addEventListener('load', redraw); addEventListener('beforeprint', redraw); addEventListener('afterprint', redraw);
+  if (document.fonts) document.fonts.ready.then(redraw); redraw();
+  const Q = [["The 1662 Virginia law said a child's status followed\u2026", ["the father", "the mother", "the church", "the king"], 1, "Children of enslaved women were born enslaved."], ["Chattel slavery means people were\u2026", ["paid workers", "treated as property for life, and inherited", "free after 7 years", "only in New England"], 1, "That is what made it different from servitude."], ["The 1705 Virginia Slave Codes\u2026", ["ended slavery", "gathered slave laws into one system", "freed servants", "gave land to Africans"], 1, "They hardened racial slavery."]], qz = document.getElementById('quiz');
+  Q.forEach(([q, opts, ok, why]) => { const d = document.createElement('div'); d.className = 'qq'; const p = document.createElement('p'); p.textContent = q; d.append(p);
+    const fb = document.createElement('div'); fb.className = 'fb';
+    opts.forEach((o, i) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = o;
+      b.onclick = () => { d.querySelectorAll('button').forEach(x => x.classList.remove('ok', 'no')); b.classList.add(i === ok ? 'ok' : 'no'); fb.textContent = (i === ok ? 'Yes! ' : 'Not quite. ') + why; }; d.append(b); });
+    d.append(fb); qz.append(d); });
+})();
+</script>
+</body>
+</html>
