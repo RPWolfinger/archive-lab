@@ -12,6 +12,9 @@
 *{box-sizing:border-box}
 body{margin:0;min-height:100vh;color:var(--ink);font:16px/1.5 Spectral,Georgia,serif;background:radial-gradient(ellipse 70% 55% at 50% 0%,rgba(232,182,90,.16),transparent 70%),radial-gradient(ellipse 60% 50% at 50% 100%,rgba(90,170,255,.12),transparent 70%),linear-gradient(180deg,#140e08,#0b0805 60%,#08111c)}
 header{text-align:center;padding:56px 20px 24px}
+.back-link{display:inline-block;margin-bottom:18px;padding:8px 16px;border:1px solid var(--gold);border-radius:999px;color:var(--gold);text-decoration:none;font-size:14.5px}
+.back-link:hover,.back-link:focus-visible{background:rgba(232,182,90,.15)}
+.back-link:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 h1{margin:0;font:700 clamp(34px,6vw,58px)/1.05 "Cormorant Garamond",Georgia,serif;color:#fff}
 .tag{margin:10px 0 0;color:var(--gold);letter-spacing:.18em;text-transform:uppercase;font-size:14px}
 .intro{max-width:640px;margin:16px auto 0;color:var(--dim)}
@@ -36,6 +39,7 @@ footer{text-align:center;color:#8fa3b8;font-size:13px;padding:0 20px 32px}
 </head>
 <body>
 <header>
+  <a class="back-link" href="https://www.wolfoshistory.com/history-lab/index.html"><span aria-hidden="true">←</span> Back to History Lab</a>
   <h1>WolfOS Spatial Archive Lab</h1>
   <p class="tag">Explore · Analyze · Interpret · Connect</p>
   <p class="intro">Pick an artifact. Turn it, zoom in, read what each part means, and think like a historian about what it tells us.</p>
